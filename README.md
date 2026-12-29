@@ -1,2 +1,0 @@
-# yiyun-store
-yiyun-store
