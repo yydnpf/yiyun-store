@@ -1,8 +1,25 @@
 {
- "version": "1.1.1",
- "url": "https://github.com/yydnpf/yiyun-store/releases/download/v1.1.1/default.exe",
- "notes": "亦云软件商店 v1.1.1（目录 v12）：修复反馈窗口标签截断；更新下载地址改为 Releases 附件 default.exe",
+ "version": "1.1.2",
+ "url": "https://github.com/yydnpf/yiyun-store/releases/download/v1.1.2/default.exe",
+ "notes": "亦云软件商店 v1.1.2（目录 v13）：顶部下载管理按钮图标放大",
  "changelog": [
+  {
+   "version": "v1.1.2 程序更新",
+   "date": "2026-12-30",
+   "items": [
+    "[优化] 顶部「下载管理」按钮图标放大：改为自绘粗箭头+托盘大图标，与文字比例协调，不再是小小的 ⬇ 字形",
+    "[优化] 顶部搜索框放大镜图标同步放大加粗，整体顶部按钮图标更醒目",
+    "[同步] 程序升至 v1.1.2，目录升至 v13；店主把新版 exe 传 GitHub Releases 标签 v1.1.2（附件名 default.exe）并覆盖上传 catalog.json、version.json 后，旧版联网打开即可一键更新"
+   ]
+  },
+  {
+   "version": "目录 v13",
+   "date": "2026-12-30",
+   "items": [
+    "[优化] 配合程序 v1.1.2：顶部下载管理按钮大图标、搜索放大镜放大",
+    "[同步] 目录升至 v13，软件库 794 款不变"
+   ]
+  },
   {
    "version": "目录 v12",
    "date": "2026-12-30",
