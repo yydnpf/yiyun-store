@@ -1,8 +1,23 @@
 {
- "version": "1.1.0",
- "url": "https://github.com/yydnpf/yiyun-store/releases/download/v1.1.0/%E4%BA%A6%E4%BA%91%E8%BD%AF%E4%BB%B6%E5%95%86%E5%BA%97.exe",
- "notes": "亦云软件商店 v1.1.0（目录 v10）：修复反馈窗口标签截断",
+ "version": "1.1.1",
+ "url": "https://github.com/yydnpf/yiyun-store/releases/download/v1.1.1/%E4%BA%A6%E4%BA%91%E8%BD%AF%E4%BB%B6%E5%95%86%E5%BA%97.exe",
+ "notes": "亦云软件商店 v1.1.1（目录 v11）：修复反馈窗口标签截断",
  "changelog": [
+  {
+   "version": "v1.1.1 程序更新",
+   "date": "2026-12-30",
+   "items": [
+    "[修复] 反馈窗口标签被输入框遮挡截断：软件名/问题描述/联系方式标签完整显示",
+    "[说明] 目录更新只更新软件列表，反馈等程序界面修复需升级程序到 v1.1.1，旧版打开弹窗点立即更新即可"
+   ]
+  },
+  {
+   "version": "目录 v11",
+   "date": "2026-12-30",
+   "items": [
+    "[同步] 目录升至 v11，配合程序 v1.1.1 反馈修复版发布"
+   ]
+  },
   {
    "version": "目录 v10",
    "date": "2026-12-30",
