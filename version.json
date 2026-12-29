@@ -1,8 +1,17 @@
 {
  "version": "1.1.1",
- "url": "https://github.com/yydnpf/yiyun-store/releases/download/v1.1.1/%E4%BA%A6%E4%BA%91%E8%BD%AF%E4%BB%B6%E5%95%86%E5%BA%97.exe",
- "notes": "亦云软件商店 v1.1.1（目录 v11）：修复反馈窗口标签截断",
+ "url": "https://github.com/yydnpf/yiyun-store/releases/download/v1.1.1/default.exe",
+ "notes": "亦云软件商店 v1.1.1（目录 v12）：修复反馈窗口标签截断；更新下载地址改为 Releases 附件 default.exe",
  "changelog": [
+  {
+   "version": "目录 v12",
+   "date": "2026-12-30",
+   "items": [
+    "[修复] 程序一键更新失败：GitHub Releases v1.1.1 附件实际文件名为 default.exe，version.json 下载地址已改为与附件完全一致的 default.exe，不再请求不存在的中文文件名地址",
+    "[说明] 以后发布程序新版时，Releases 附件统一使用英文文件名 default.exe 或 yiyun-store.exe，version.json 的 url 必须与附件文件名逐字一致，避免中文文件名被改名或编码不一致导致 404",
+    "[同步] 目录升至 v12；店主覆盖上传 catalog.json 与 version.json 后，旧版联网打开即可检测 v1.1.1 并一键更新"
+   ]
+  },
   {
    "version": "v1.1.1 程序更新",
    "date": "2026-12-30",
