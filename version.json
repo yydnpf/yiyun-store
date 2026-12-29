@@ -1,8 +1,27 @@
 {
- "version": "1.2.1",
- "url": "https://github.com/yydnpf/yiyun-store/releases/download/v1.2.1/default.exe",
- "notes": "亦云软件商店 v1.2.1（目录 v16）：详情页图片轮播+微软商店风格主界面+更新弹窗居中美化+二维码收小，84款有官方图",
+ "version": "1.2.2",
+ "url": "https://github.com/yydnpf/yiyun-store/releases/download/v1.2.2/default.exe",
+ "notes": "亦云软件商店 v1.2.2（目录 v17）：兼容性修复（不索要管理员/真实下载文件夹/Defender新路径/长路径/旧系统提示）",
  "changelog": [
+  {
+   "version": "v1.2.2 程序更新",
+   "date": "2026-12-30",
+   "items": [
+    "[优化] 兼容性：程序清单声明 asInvoker，商店本身不索要管理员权限，普通账户可直接打开；安装软件时系统弹窗点「是」即可，取消授权不再报错崩溃",
+    "[优化] 兼容性：声明支持 Windows 10/11 与 PerMonitorV2 DPI、长路径，中文用户名/中文路径/深层目录更稳",
+    "[修复] 下载位置改用系统真实「下载」文件夹（被 OneDrive 或手动改过位置也能找对）",
+    "[修复] Defender 扫毒兼容新版平台目录 MpCmdRun，旧路径找不到时自动找新版",
+    "[新增] 系统过旧友好提示：低于 Windows 10 1607 时弹窗说明兼容范围"
+   ]
+  },
+  {
+   "version": "目录 v17",
+   "date": "2026-12-30",
+   "items": [
+    "[优化] 目录升至 v17：兼容性修复版同步，软件库 819 款不变",
+    "[现状] 兼容范围：Windows 10 1607+/Windows 11 64 位；32 位系统、Win7/8 不支持（.NET 8 自包含 win-x64）"
+   ]
+  },
   {
    "version": "v1.2.1 程序更新",
    "date": "2026-12-30",
