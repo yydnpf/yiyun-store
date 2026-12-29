@@ -1,8 +1,22 @@
 {
- "version": "1.2.2",
- "url": "https://github.com/yydnpf/yiyun-store/releases/download/v1.2.2/default.exe",
- "notes": "亦云软件商店 v1.2.2（目录 v17）：兼容性修复（不索要管理员/真实下载文件夹/Defender新路径/长路径/旧系统提示）",
+ "version": "1.2.3",
+ "url": "https://github.com/yydnpf/yiyun-store/releases/download/v1.2.3/default.exe",
+ "notes": "亦云软件商店 v1.2.3（目录 v18）：右上角微信二维码放大到 96px，扫码更清晰",
  "changelog": [
+  {
+   "version": "v1.2.3 程序更新",
+   "date": "2026-12-30",
+   "items": [
+    "[优化] 右上角微信二维码由 64px 放大到 96px，扫码更清晰；顶部栏同步加高，搜索框、下载管理与微信号垂直居中，不挡操作"
+   ]
+  },
+  {
+   "version": "目录 v18",
+   "date": "2026-12-30",
+   "items": [
+    "[优化] 目录升至 v18：右上角二维码放大版同步，软件库 819 款不变"
+   ]
+  },
   {
    "version": "v1.2.2 程序更新",
    "date": "2026-12-30",
