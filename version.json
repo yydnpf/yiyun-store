@@ -1,8 +1,22 @@
 {
- "version": "1.2.6",
- "url": "https://github.com/yydnpf/yiyun-store/releases/download/v1.2.6/default.exe",
- "notes": "亦云软件商店 v1.2.5（目录 v20）：自更新多源测速+多线程分段+断点续传，更新更快",
+ "version": "1.2.7",
+ "url": "https://github.com/yydnpf/yiyun-store/releases/download/v1.2.7/default.exe",
+ "notes": "亦云软件商店 v1.2.7（目录 v22）：右上角微信/电话复制提示去重，电话完整显示",
  "changelog": [
+  {
+   "version": "v1.2.7 程序更新",
+   "date": "2026-12-30",
+   "items": [
+    "[修复] 右上角微信与电话各写一遍「点击复制」重复、电话行被截断：只保留一处小字提示，电话完整显示，布局放宽"
+   ]
+  },
+  {
+   "version": "目录 v22",
+   "date": "2026-12-30",
+   "items": [
+    "[同步] 目录升至 v22，配合程序 v1.2.7；软件库 819 款不变"
+   ]
+  },
   {
    "version": "v1.2.6 程序更新",
    "date": "2026-12-30",
