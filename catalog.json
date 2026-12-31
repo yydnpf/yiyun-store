@@ -4,16 +4,18 @@
    "n": "微信",
    "c": "聊天办公",
    "d": "腾讯即时通讯，聊天传文件",
-   "u": "https://dldir1.qq.com/weixin/Windows/WeChatSetup.exe",
+   "u": "https://dldir1v6.qq.com/weixin/Universal/Windows/WeChatWin_4.2.2.exe",
    "direct": true,
    "col": "#07C160",
    "i": "微",
-   "page": "https://dldir1.qq.com/weixin/Windows/WeChatSetup.exe",
+   "page": "https://pc.weixin.qq.com/",
    "icon": 0,
    "img": null,
    "score": 4.5,
    "review": "人手一个的国民应用，聊天传文件都离不开，就是体积越来越大。",
-   "imgs": []
+   "imgs": [],
+   "ver": "4.2.2",
+   "upd": "pinned"
   },
   {
    "n": "QQ",
@@ -28,7 +30,9 @@
    "img": null,
    "score": 4.3,
    "review": "老牌聊天工具，功能齐全，年轻人用得少了但办公传文件还很稳。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "9.9.38.55173"
   },
   {
    "n": "钉钉",
@@ -50,7 +54,9 @@
     "https://gw.alicdn.com/imgextra/i2/O1CN01l2ZUjPwuTpL32pF5_!!6000000003528-2-tps-1500-1143.png",
     "https://img.alicdn.com/imgextra/i2/O1CN0113f00k75r4H32pCM_!!6000000000586-2-tps-1500-974.png",
     "https://gw.alicdn.com/imgextra/i3/O1CN014Siv8793TJH32pC8_!!6000000000942-2-tps-1500-960.png"
-   ]
+   ],
+   "upd": "pinned",
+   "ver": "8.2.0"
   },
   {
    "n": "飞书",
@@ -67,7 +73,9 @@
    "review": "界面清爽协作顺手，文档会议一体，口碑在办公软件里靠前。",
    "imgs": [
     "https://p16-hera-sg.larksuitecdn.com/tos-alisg-i-hn4qzgxq2n-sg/589f47191ffc4b69976865b0d3df6906.jpeg~tplv-hn4qzgxq2n-image-v1:0:0.image"
-   ]
+   ],
+   "upd": "pinned",
+   "ver": "8.12.7"
   },
   {
    "n": "企业微信",
@@ -89,7 +97,8 @@
     "https://wwcdn.weixin.qq.com/node/wework/images/04.cd6bc4e570.png",
     "https://wwcdn.weixin.qq.com/node/wework/images/06.a954815a1f.png",
     "https://wwcdn.weixin.qq.com/node/wework/images/202403011904.a28961f60a.png"
-   ]
+   ],
+   "upd": "auto"
   },
   {
    "n": "WPS Office",
@@ -108,7 +117,8 @@
     "https://qn.cache.wpscdn.cn/kdocs/wpsOfficial/office_wps_newly.png",
     "https://qn.cache.wpscdn.cn/kdocs/wpsOfficial/office_365_newly.png",
     "https://qn.cache.wpscdn.cn/kdocs/wpsOfficial/office_365_newly.webp"
-   ]
+   ],
+   "upd": "auto"
   },
   {
    "n": "腾讯会议",
@@ -126,7 +136,9 @@
    "imgs": [
     "https://cdn.meeting.tencent.com/pro/158fe6e13afc7552cb3c4012ecde9c96.jpg",
     "https://cdn.meeting.tencent.com/pro/396cd875016bbca98c7ea3e2e4e64873.png"
-   ]
+   ],
+   "upd": "pinned",
+   "ver": "3.50.0.441"
   },
   {
    "n": "Zoom",
@@ -146,7 +158,8 @@
     "https://st1.zoom.us/homepage/20261223-1654/primary/dist/assets/zoommedia/meetings.jpg",
     "https://st1.zoom.us/homepage/20261223-1654/primary/dist/assets/zoommedia/collaboration.webp",
     "https://st1.zoom.us/homepage/20261223-1654/primary/dist/assets/zoommedia/my-notes-hp-card.webp"
-   ]
+   ],
+   "upd": "auto"
   },
   {
    "n": "腾讯文档",
@@ -161,7 +174,9 @@
    "img": null,
    "score": 4.3,
    "review": "在线协作方便，分享链接就能多人编辑，轻办公够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "64.30002"
   },
   {
    "n": "石墨文档",
@@ -176,7 +191,8 @@
    "img": null,
    "score": 4.2,
    "review": "界面干净的在线文档，团队协作口碑不错。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "有道云笔记",
@@ -191,7 +207,8 @@
    "img": null,
    "score": 4.1,
    "review": "老牌云笔记，同步稳定，界面中规中矩。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "印象笔记",
@@ -206,7 +223,8 @@
    "img": null,
    "score": 3.9,
    "review": "曾经的笔记标杆，近几年口碑下滑，功能仍够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Outlook",
@@ -225,7 +243,8 @@
     "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/1032407-accordion-1.1-800x513?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=2000&hei=1283&qlt=100&fmt=png-alpha&fit=constrain",
     "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/VerticalAccordion-1-3-656x504?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=2000&hei=1537&qlt=100&fmt=png-alpha&fit=constrain",
     "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/1032407-accordion-1.4-800x513?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=2000&hei=1283&qlt=100&fmt=png-alpha&fit=constrain"
-   ]
+   ],
+   "upd": "page"
   },
   {
    "n": "Thunderbird",
@@ -244,7 +263,8 @@
     "https://www.thunderbird.net/media/img/thunderbird/new/screens/153-mail-screen.png",
     "https://www.thunderbird.net/media/img/thunderbird/new/screens/calendar-screen.png",
     "https://www.thunderbird.net/media/img/thunderbird/new/screens/laptop-bg.png"
-   ]
+   ],
+   "upd": "auto"
   },
   {
    "n": "Foxmail",
@@ -261,7 +281,9 @@
    "review": "国产邮件客户端口碑好，界面清爽。",
    "imgs": [
     "https://rescdn.qqmail.com/node/qy/qywebapp/foxmail/images/pc/zh/mainbanner_content$42cec0d8.png"
-   ]
+   ],
+   "upd": "pinned",
+   "ver": "7.2.21.453"
   },
   {
    "n": "Notion",
@@ -280,7 +302,8 @@
     "https://www.notion.com/front-static/meta/homepage-dollywood.jpg",
     "https://www.notion.com/_next/image?url=%2Ffront-static%2Fpages%2Fdownload%2Fnotion%2Fdesktop.jpg&w=1920&q=75",
     "https://www.notion.com/front-static/meta/global-evergreen-03.png"
-   ]
+   ],
+   "upd": "auto"
   },
   {
    "n": "Microsoft Teams",
@@ -299,7 +322,8 @@
     "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/3380400-NewHero-Background-1600x616?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=2000&hei=770&qlt=100&fit=constrain",
     "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/448353-FEATURED-NEWS-2-2000x858?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=2000&hei=858&qlt=100&fit=constrain",
     "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Products-Card-Background_1600x1038?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=1600&hei=1038&qlt=100&fmt=png-alpha&fit=constrain"
-   ]
+   ],
+   "upd": "auto"
   },
   {
    "n": "金山文档",
@@ -314,7 +338,8 @@
    "img": null,
    "score": 4.0,
    "review": "金山在线协作文档，团队用起来顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "网易云音乐",
@@ -333,7 +358,8 @@
     "https://music.163.com/style/web2/img/down/down_pc_bgi.png",
     "https://music.163.com/style/web2/img/down/audio_pc_bgi.png",
     "http://p3.music.126.net/tBTNafgjNnTL1KlZMt7lVA==/18885211718935735.jpg"
-   ]
+   ],
+   "upd": "auto"
   },
   {
    "n": "QQ音乐",
@@ -348,7 +374,8 @@
    "img": null,
    "score": 4.3,
    "review": "曲库全音质好，会员体系复杂了点。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "酷狗音乐",
@@ -369,7 +396,8 @@
     "https://download.kugou.com/static/images/v20/s2_pic1.png",
     "https://download.kugou.com/static/images/v20/s3_pic1.png",
     "https://download.kugou.com/static/images/v20/s4_pic1.png"
-   ]
+   ],
+   "upd": "auto"
   },
   {
    "n": "爱奇艺",
@@ -386,7 +414,8 @@
    "review": "剧集资源强，会员和广告套路常被吐槽。",
    "imgs": [
     "https://pic1.iqiyipic.com/lequ/common/lego/20241230/ca8731e3f4ea48ec81e125402dedfd48.jpg"
-   ]
+   ],
+   "upd": "auto"
   },
   {
    "n": "腾讯视频",
@@ -401,7 +430,8 @@
    "img": null,
    "score": 4.0,
    "review": "独播剧多，客户端和会员体验中规中矩。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "优酷",
@@ -418,7 +448,9 @@
    "review": "老牌视频平台，独播内容和体验稍逊一筹。",
    "imgs": [
     "https://img.alicdn.com/imgextra/i1/O1CN01wRgQpL1l5LC6KicNR_!!6000000004767-49-tps-2014-1382.webp"
-   ]
+   ],
+   "upd": "pinned",
+   "ver": "9.5.6.1001"
   },
   {
    "n": "芒果TV",
@@ -436,7 +468,8 @@
    "imgs": [
     "https://ugc.hitv.com/platform_oss/BC03D7CB450F4323B26FE4C4FF2C9409.png",
     "https://ossimg.hitv.com/platform_oss/C10EE94622C3400F8BBD3E2534360A06.png"
-   ]
+   ],
+   "upd": "page"
   },
   {
    "n": "哔哩哔哩",
@@ -456,7 +489,8 @@
     "https://i0.hdslb.com/bfs/activity-plat/static/20220518/49ddaeaba3a23f61a6d2695de40d45f0/jfh2rRs97W.png",
     "https://i0.hdslb.com/bfs/activity-plat/static/20220610/49ddaeaba3a23f61a6d2695de40d45f0/MkAAqz6WRJ.png",
     "https://i0.hdslb.com/bfs/activity-plat/static/20220518/49ddaeaba3a23f61a6d2695de40d45f0/jSAqXZl9BG.png"
-   ]
+   ],
+   "upd": "auto"
   },
   {
    "n": "抖音",
@@ -471,7 +505,9 @@
    "img": null,
    "score": 4.3,
    "review": "短视频国民应用，算法强，电脑版刷起来也上头。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "8.8.1"
   },
   {
    "n": "PotPlayer",
@@ -491,13 +527,14 @@
     "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHM0OYfiFeMI2p9MWie0CvL99U4GA1gf6_kayTt_kBblFwHwo8BW8JXlqfnYxKPmmBQqJcI.j2SjwE0yhR9mJJrBadj2k5Wv7JpFBBQCtpOJuHbKPMY4QaKep31vpnQF6c9JWLC8dTu44lTZCrljSVT4-&format=source",
     "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHM0OYfiFeMI2p9MWie0CvL99U4GA1gf6_kayTt_kBblFwHwo8BW8JXlqfnYxKPmmBQqJcI.j2SjwE0yhR9mJJrCb_Wl.K.YDqmChJE8._yzv_ONNYzNaoI4VMGta81KcA2jNOZ0SxOHsHXWg6AHStwI-&format=source",
     "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHM0OYfiFeMI2p9MWie0CvL99U4GA1gf6_kayTt_kBblFwHwo8BW8JXlqfnYxKPmmBQqJcI.j2SjwE0yhR9mJJrD98kyTLBqbYyxCltW4rZWLjv9d9M_7xY23.UX0ILDGMQCdMv0drj7Bim4iJDAAkSc-&format=source"
-   ]
+   ],
+   "upd": "auto"
   },
   {
    "n": "VLC",
    "c": "影音娱乐",
    "d": "开源跨平台播放器",
-   "u": "https://download.videolan.org/vlc/3.0.21/win64/vlc-3.0.21-win64.exe",
+   "u": "https://download.videolan.org/vlc/3.0.24/win64/vlc-3.0.24-win64.exe",
    "direct": true,
    "col": "#FF7900",
    "i": "V",
@@ -512,7 +549,9 @@
     "http://images.videolan.org/vlc/screenshots/1.0.0/vlc_101_w7_2.jpg",
     "http://images.videolan.org/vlc/screenshots/1.0.0/vlc_101_w7_1.jpg",
     "http://images.videolan.org/vlc/screenshots/1.0.0/vlc_101_w7.jpg"
-   ]
+   ],
+   "ver": "3.0.24",
+   "upd": "pinned"
   },
   {
    "n": "剪映专业版",
@@ -534,13 +573,15 @@
     "https://lf3-static.bytednsdoc.com/obj/eden-cn/bvfllz_vlkpc_nb/ljhwZthlaukjlkulzlp/jianying_web/jy_37bdc3859588295828ba5de4.jpg",
     "https://lf3-static.bytednsdoc.com/obj/eden-cn/bvfllz_vlkpc_nb/ljhwZthlaukjlkulzlp/jianying_web/home_old_a6488350f96ac63821fb.png",
     "https://lf3-static.bytednsdoc.com/obj/eden-cn/bvfllz_vlkpc_nb/ljhwZthlaukjlkulzlp/jianying_web/home_old_dfba7bd2f44eeeee35c9.png"
-   ]
+   ],
+   "upd": "pinned",
+   "ver": "1.2.64"
   },
   {
    "n": "OBS Studio",
    "c": "直播短视频",
    "d": "直播推流录屏免费开源",
-   "u": "https://cdn-fastly.obsproject.com/downloads/OBS-Studio-31.0.3-Windows-Installer.exe",
+   "u": "https://cdn-fastly.obsproject.com/downloads/OBS-Studio-33.1.0-Windows-x64-Installer.exe",
    "direct": true,
    "col": "#302E31",
    "i": "O",
@@ -555,7 +596,9 @@
     "https://obsproject.com/assets/images/features-new/scenes.png",
     "https://obsproject.com/assets/images/features-new/mixer.png",
     "https://obsproject.com/assets/images/features-new/properties.png"
-   ]
+   ],
+   "ver": "33.1.0",
+   "upd": "pinned"
   },
   {
    "n": "喜马拉雅",
@@ -570,7 +613,8 @@
    "img": null,
    "score": 4.2,
    "review": "有声书和播客资源丰富，付费内容偏多。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "蜻蜓FM",
@@ -585,7 +629,8 @@
    "img": null,
    "score": 3.8,
    "review": "网络电台音频，同类里口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "AcFun",
@@ -600,7 +645,8 @@
    "img": null,
    "score": 4.2,
    "review": "A 站弹幕文化发源地，社区氛围独特。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "搜狐视频",
@@ -615,7 +661,9 @@
    "img": null,
    "score": 3.6,
    "review": "老牌视频平台，美剧资源曾经强。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "7.3.5.0"
   },
   {
    "n": "有道词典",
@@ -630,7 +678,8 @@
    "img": null,
    "score": 4.3,
    "review": "查词翻译老牌，学习功能全，广告偏多。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Anki",
@@ -645,7 +694,9 @@
    "img": null,
    "score": 4.6,
    "review": "间隔重复记忆神器，背单词和备考口碑封神。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "25.02.6"
   },
   {
    "n": "欧路词典",
@@ -660,7 +711,8 @@
    "img": null,
    "score": 4.5,
    "review": "词库可扩展，查词体验口碑好。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "金山词霸",
@@ -675,7 +727,9 @@
    "img": null,
    "score": 4.1,
    "review": "金山词典翻译，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "800.12012"
   },
   {
    "n": "GeoGebra",
@@ -690,7 +744,9 @@
    "img": null,
    "score": 4.4,
    "review": "数学绘图几何学习，学生党够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "6.0"
   },
   {
    "n": "Scratch",
@@ -705,7 +761,8 @@
    "img": null,
    "score": 4.0,
    "review": "少儿图形化编程，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "DeepL翻译",
@@ -720,7 +777,8 @@
    "img": null,
    "score": 4.6,
    "review": "翻译质量口碑领先，译文自然。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "同花顺",
@@ -735,7 +793,8 @@
    "img": null,
    "score": 4.3,
    "review": "股票行情交易国民应用，功能全广告偏多。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "东方财富",
@@ -750,7 +809,8 @@
    "img": null,
    "score": 4.3,
    "review": "金融终端信息全，股民装机常客。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "大智慧",
@@ -765,7 +825,8 @@
    "img": null,
    "score": 3.9,
    "review": "老牌股票软件，存在感不如同花顺。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "金蝶",
@@ -780,7 +841,8 @@
    "img": null,
    "score": 4.0,
    "review": "财务与企业管理，企业用户口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "用友",
@@ -795,7 +857,8 @@
    "img": null,
    "score": 3.9,
    "review": "企业管理软件，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "管家婆",
@@ -810,7 +873,8 @@
    "img": null,
    "score": 4.0,
    "review": "进销存财务管理，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "畅捷通",
@@ -825,7 +889,8 @@
    "img": null,
    "score": 3.7,
    "review": "小微企业财务软件，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "通达信",
@@ -840,7 +905,8 @@
    "img": null,
    "score": 4.2,
    "review": "股票分析老牌，公式系统口碑独一份。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Wind万得",
@@ -855,7 +921,8 @@
    "img": null,
    "score": 4.0,
    "review": "金融数据终端，投资者工具口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Steam",
@@ -875,7 +942,8 @@
     "https://cdn.fastly.steamstatic.com/store/about/cta_hero_hardware.png",
     "https://cdn.fastly.steamstatic.com/store/about/cta_hero_steamworks.png",
     "https://cdn.fastly.steamstatic.com/store/about/videos/about_hero_loop_web.png"
-   ]
+   ],
+   "upd": "auto"
   },
   {
    "n": "Epic Games",
@@ -894,7 +962,8 @@
     "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHM0OYfiFeMI2p9MWie0CvL99U4GA1gf6_kayTt_kBblFwHwo8BW8JXlqfnYxKPmmBaCZi8ClpwbXOgA6G7dvea9IjveTlBU23CxFZY01LsrKUBXnoNpy4TpA_7mioiygi7GgUvFn4BZSHAwWTaatBy4-&format=source",
     "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHM0OYfiFeMI2p9MWie0CvL99U4GA1gf6_kayTt_kBblFwHwo8BW8JXlqfnYxKPmmBaCZi8ClpwbXOgA6G7dvea9Ljuddi5UaiZ9NDmNB4EhyY4SVfl4AkpFACooYcqYkps9m7FluDr86qrEHsS5J3Bo-&format=source",
     "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHM0OYfiFeMI2p9MWie0CvL99U4GA1gf6_kayTt_kBblFwHwo8BW8JXlqfnYxKPmmBaCZi8ClpwbXOgA6G7dvea94KkKgbRbIgovEiVyA2SVKJmjSUDc0C_GXho_buEJegIGnygRrB3_HPe6y2KhFIFQ-&format=source"
-   ]
+   ],
+   "upd": "auto"
   },
   {
    "n": "WeGame",
@@ -912,7 +981,8 @@
    "imgs": [
     "https://wegame.gtimg.com/g.55555-r.c4663/wegame-home/sc02-03.514d7db8.png",
     "https://wegame.gtimg.com/g.55555-r.c4663/wegame-home/sc02-04.edb80b59.png"
-   ]
+   ],
+   "upd": "page"
   },
   {
    "n": "战网 Battle.net",
@@ -931,7 +1001,8 @@
     "https://blz-contentstack-images.akamaized.net/v3/assets/blt13393558c8f39060/bltf68ff1662f4f45df/64513439e446c34a461268aa/desktop_meta.png",
     "https://blz-contentstack-images.akamaized.net/v3/assets/blt13393558c8f39060/blt7f7d3da060dc3644/6a876fbf4b66aaa7e591cf44/header-bg-lg-Updated.png?imdensity=2&imwidth=2600",
     "https://blz-contentstack-images.akamaized.net/v3/assets/blt13393558c8f39060/blt3faf93a85c0d6576/68a7a719324fafb430f8f1ee/header-bg-sm.jpg?imdensity=2&imwidth=2600"
-   ]
+   ],
+   "upd": "auto"
   },
   {
    "n": "EA app",
@@ -952,7 +1023,8 @@
     "https://drop-assets.ea.com/images/6z0LCWDPe0x00kGrrSb1sF/45bc602d23eba75cafb67491f4832945/ea-app-monitor-4x3.png",
     "https://drop-assets.ea.com/images/8Q9faebzF5TyxxrFlYOrL/dd7a59887d3e1165733711aba42e9b41/ea-app-cta-windows.png.adapt.crop16x9.652w.png?im=AspectCrop=(16,9),xPosition=0.4836795252225519,yPosition=0.48412698412698413",
     "https://drop-assets.ea.com/images/6z2YZmaQ714qNZDcSnsima/1f98dcd72c25d88391d7e38a79649889/ea-app-update-discovery-7x2-xl.jpg?im=AspectCrop=(16,9),xPosition=0.5,yPosition=0.5"
-   ]
+   ],
+   "upd": "auto"
   },
   {
    "n": "育碧 Connect",
@@ -973,7 +1045,8 @@
     "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/2Q6uzakhSf2t6sCEw3ovJu/226615a0133931a389873867c0974ba9/UCW_Promo2.png",
     "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/1Jx5tMvJFDuBTWNRvfSYUW/d2bd9ef000e1bb67e89817093723c621/UCW_Custom_background.png",
     "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/7FZOXnv4uqN3i6QE5ZIjOG/ad184d6f6f4d79ce75f360f0681421e7/Visu3-UBI-ConnectV2.png"
-   ]
+   ],
+   "upd": "auto"
   },
   {
    "n": "GOG Galaxy",
@@ -991,7 +1064,9 @@
    "imgs": [
     "https://gogalaxy.gog-statics.com/build/images/og-image-75880af6.jpg",
     "https://gogalaxy.gog-statics.com/build/images/gog-galaxy-splash-en-94c88b8d.png"
-   ]
+   ],
+   "upd": "pinned",
+   "ver": "2.0"
   },
   {
    "n": "UU加速器",
@@ -1009,7 +1084,9 @@
    "imgs": [
     "https://uu.163.com/res/img/download/kv_windows.png",
     "https://uu.163.com/res/img/download/kv_mac.png"
-   ]
+   ],
+   "upd": "pinned",
+   "ver": "6.27.1"
   },
   {
    "n": "雷神加速器",
@@ -1029,7 +1106,8 @@
     "https://picture.leigod.com/uploads/images/2026-07-27/1785140081267596.jpg",
     "https://picture.leigod.com/uploads/images/2026-07-27/1785140108154887.jpg",
     "https://picture.leigod.com/uploads/images/2026-07-27/1785140117519196.jpg"
-   ]
+   ],
+   "upd": "auto"
   },
   {
    "n": "奇游加速器",
@@ -1044,7 +1122,8 @@
    "img": null,
    "score": 4.2,
    "review": "主机和 PC 加速都做，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "腾讯游戏加速器",
@@ -1059,7 +1138,8 @@
    "img": null,
    "score": 3.8,
    "review": "腾讯官方游戏加速，游戏玩家实用工具，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "网易云游戏",
@@ -1074,7 +1154,8 @@
    "img": null,
    "score": 4.0,
    "review": "云端玩游戏免下载，玩对应游戏基本绕不开。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "咪咕快游",
@@ -1089,7 +1170,8 @@
    "img": null,
    "score": 3.9,
    "review": "中国移动云游戏，平台体验中规中矩。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "虎牙直播",
@@ -1109,7 +1191,8 @@
     "https://www.huya.com/download/assets/PC2-CgSrI9J_.png",
     "https://www.huya.com/download/assets/PC3-IDFGbjxg.png",
     "https://www.huya.com/download/assets/PC-Live-D26Ev8Qg.png"
-   ]
+   ],
+   "upd": "auto"
   },
   {
    "n": "YY语音",
@@ -1128,7 +1211,9 @@
     "https://web.yystatic.com/project/pcyy/pc/assets/images/bg_02.4c39f38a.png",
     "https://web.yystatic.com/project/pcyy/pc/assets/images/bg.e04e37e1.png",
     "https://web.yystatic.com/project/pcyy/pc/assets/images/bg.2a1821d8.png"
-   ]
+   ],
+   "upd": "pinned",
+   "ver": "9.56.0.0"
   },
   {
    "n": "开黑啦 KOOK",
@@ -1147,7 +1232,9 @@
     "https://img.kookapp.cn/assets/item/resources/content-1@2x.png",
     "https://img.kookapp.cn/assets/item/resources/content-2@2x.png",
     "https://img.kookapp.cn/assets/item/resources/content-3@2x.png"
-   ]
+   ],
+   "upd": "pinned",
+   "ver": "0.114.4.0"
   },
   {
    "n": "Discord",
@@ -1168,7 +1255,8 @@
     "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6634cb38dc3cb7acca8fa801_BKG-p-1080.webp",
     "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6a91b04dee3b20d605b76581_Card%20Characters-p-1080.png",
     "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6634ceb1970de13881b1bfd4_Art-p-1080.webp"
-   ]
+   ],
+   "upd": "auto"
   },
   {
    "n": "百度网盘",
@@ -1185,7 +1273,9 @@
    "review": "资源分享离不开，限速和会员套路常被吐槽。",
    "imgs": [
     "https://ndstatic.cdn.bcebos.com/tongxunlu/images/browser_not_supported.png"
-   ]
+   ],
+   "upd": "pinned",
+   "ver": "8.11.7.101"
   },
   {
    "n": "阿里云盘",
@@ -1202,7 +1292,9 @@
    "review": "不限速口碑起家，功能和容量政策在调整。",
    "imgs": [
     "https://gw.alicdn.com/imgextra/i1/O1CN01vXHMH11c2Hljomy78_!!6000000003542-2-tps-909-700.png"
-   ]
+   ],
+   "upd": "pinned",
+   "ver": "6.9.3"
   },
   {
    "n": "夸克网盘",
@@ -1221,7 +1313,8 @@
     "https://image.quark.cn/s/uae/g/3o/broccoli/resource/202603/9c94d400-2393-11f1-88be-6f3c25c7c513.png",
     "https://image.quark.cn/s/uae/g/3o/broccoli/resource/202311/1c69d780-8368-11ee-8302-1dc72091cc01.png",
     "https://image.quark.cn/s/uae/g/3o/broccoli/resource/202311/48d01a70-7ad3-11ee-9872-11ffbbb46c2f.png"
-   ]
+   ],
+   "upd": "page"
   },
   {
    "n": "迅雷",
@@ -1238,7 +1331,9 @@
    "review": "下载老牌，限速会员和广告争议多年。",
    "imgs": [
     "https://www.xunlei.com/main/b4.png"
-   ]
+   ],
+   "upd": "pinned",
+   "ver": "12.4.12.4002"
   },
   {
    "n": "IDM",
@@ -1258,7 +1353,8 @@
     "https://www.internetdownloadmanager.com/images/categories.gif",
     "https://www.internetdownloadmanager.com/images/queue.png",
     "https://www.internetdownloadmanager.com/images/skpscr.jpeg"
-   ]
+   ],
+   "upd": "auto"
   },
   {
    "n": "FDM",
@@ -1273,7 +1369,8 @@
    "img": null,
    "score": 4.4,
    "review": "免费下载管理器，下载存储够用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "qBittorrent",
@@ -1293,7 +1390,9 @@
     "https://www.qbittorrent.org/img/screenshots/linux/2.webp",
     "https://www.qbittorrent.org/img/screenshots/linux/3.webp",
     "https://www.qbittorrent.org/img/qb_banner.webp"
-   ]
+   ],
+   "upd": "pinned",
+   "ver": "5.3.2"
   },
   {
    "n": "BitTorrent",
@@ -1308,7 +1407,8 @@
    "img": null,
    "score": 3.4,
    "review": "BT 下载老牌，广告和捆绑争议不少。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "115网盘",
@@ -1323,7 +1423,9 @@
    "img": null,
    "score": 4.0,
    "review": "老牌网盘，离线下载是特色，会员门槛偏高。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "25.0.6.5"
   },
   {
    "n": "天翼云盘",
@@ -1338,7 +1440,8 @@
    "img": null,
    "score": 4.0,
    "review": "运营商云盘，容量大，体验中规中矩。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "移动云盘",
@@ -1353,7 +1456,9 @@
    "img": null,
    "score": 4.0,
    "review": "中国移动云盘，日常传文件存资源顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "800000858.2"
   },
   {
    "n": "联通云盘",
@@ -1368,7 +1473,9 @@
    "img": null,
    "score": 4.0,
    "review": "中国联通云盘，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "2.8.16"
   },
   {
    "n": "坚果云",
@@ -1383,7 +1490,8 @@
    "img": null,
    "score": 4.4,
    "review": "同步稳定口碑好，办公文件同步首选之一。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "腾讯微云",
@@ -1398,7 +1506,9 @@
    "img": null,
    "score": 4.0,
    "review": "腾讯微云PC端，下载存储够用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "5.2.1611"
   },
   {
    "n": "Microsoft Edge",
@@ -1413,7 +1523,8 @@
    "img": null,
    "score": 4.4,
    "review": "系统自带越来越好用，垂直标签和分屏口碑不错，推广略多。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Google Chrome",
@@ -1433,7 +1544,8 @@
     "https://www.google.com/chrome/static/images/intl/zh_Hans_CN/dev-components/extensions-ui-2x.webp",
     "https://www.google.com/chrome/static/images/intl/zh_Hans_CN/dev-components/home-poster-2x.webp",
     "https://www.google.com/chrome/static/images/v2/gallery/workspace-1-2x.webp"
-   ]
+   ],
+   "upd": "auto"
   },
   {
    "n": "Firefox 火狐",
@@ -1453,7 +1565,8 @@
     "https://www.firefox.com/media/cms/images/Cropped_UI_Desktop_Light.width-1000.webp",
     "https://www.firefox.com/media/cms/images/Cropped_UI_Desktop_Dark.width-1000.webp",
     "https://www.firefox.com/media/cms/images/Mac_-_2_-_Desktop_-_Light_j5USjiV_bNkMCdQ.width-1450.webp"
-   ]
+   ],
+   "upd": "auto"
   },
   {
    "n": "夸克浏览器",
@@ -1468,7 +1581,9 @@
    "img": null,
    "score": 4.3,
    "review": "清爽无广告，网盘和文档功能加分，年轻人爱用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "7.7.0.1113"
   },
   {
    "n": "搜狗浏览器",
@@ -1483,7 +1598,8 @@
    "img": null,
    "score": 3.2,
    "review": "曾经的双核浏览器代表，广告推广多，口碑明显下滑。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "QQ浏览器",
@@ -1498,7 +1614,8 @@
    "img": null,
    "score": 3.5,
    "review": "功能堆得全，但弹窗推广让很多人敬而远之。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "微信输入法",
@@ -1513,7 +1630,9 @@
    "img": null,
    "score": 4.4,
    "review": "干净无广告，跨设备复制粘贴是杀手锏，口碑上升中。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "3.0.5.49"
   },
   {
    "n": "搜狗输入法",
@@ -1528,7 +1647,9 @@
    "img": null,
    "score": 3.6,
    "review": "词库和打字体验强，广告弹窗争议也一直跟着它。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "16.12.0.7313"
   },
   {
    "n": "百度输入法",
@@ -1543,7 +1664,8 @@
    "img": null,
    "score": 3.8,
    "review": "语音和手写不错，推广内容偏多。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "讯飞输入法",
@@ -1558,7 +1680,9 @@
    "img": null,
    "score": 4.2,
    "review": "语音输入识别口碑领先，打字党也够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "3.0.1750"
   },
   {
    "n": "手心输入法",
@@ -1573,7 +1697,9 @@
    "img": null,
    "score": 3.9,
    "review": "手心拼音输入法，日常上网打字够用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "5.0.0.8790"
   },
   {
    "n": "驱动总裁",
@@ -1594,7 +1720,8 @@
     "https://www.sysceo.com/Uploads/2021/12/05/61ac590ec8969821277.jpg",
     "https://www.sysceo.com/Uploads/2022/05/26/628f90e164f35413347.jpg",
     "https://www.sysceo.com/images/zt/dc_banner.png"
-   ]
+   ],
+   "upd": "auto"
   },
   {
    "n": "图吧工具箱",
@@ -1612,7 +1739,9 @@
    "review": "装机验机工具合集，硬件玩家口碑极好。",
    "imgs": [
     "https://www.tbtool.cn/rc_images/aboutimg.png"
-   ]
+   ],
+   "upd": "pinned",
+   "ver": "2026.08"
   },
   {
    "n": "NVIDIA驱动",
@@ -1627,7 +1756,8 @@
    "img": null,
    "score": 3.9,
    "review": "N卡驱动，按型号选版本，对应品牌用户必备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "AMD驱动",
@@ -1642,7 +1772,8 @@
    "img": null,
    "score": 4.1,
    "review": "A卡锐龙驱动，按型号下载，硬件玩家实用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Intel驱动",
@@ -1657,7 +1788,8 @@
    "img": null,
    "score": 3.7,
    "review": "英特尔驱动与支持中心，装机找驱动认准官方入口。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "华硕驱动",
@@ -1672,7 +1804,8 @@
    "img": null,
    "score": 3.6,
    "review": "华硕主板显卡驱动支持，口碑一般，装之前多比较同类。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "微星驱动",
@@ -1687,7 +1820,8 @@
    "img": null,
    "score": 3.9,
    "review": "微星主板显卡驱动下载，对应品牌用户必备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "技嘉驱动",
@@ -1702,7 +1836,8 @@
    "img": null,
    "score": 3.7,
    "review": "技嘉主板显卡驱动支持，对应品牌用户必备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "七彩虹 iGame",
@@ -1717,7 +1852,8 @@
    "img": null,
    "score": 3.7,
    "review": "七彩虹显卡驱动与工具，装机找驱动认准官方入口。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "影驰 GALAX",
@@ -1732,7 +1868,8 @@
    "img": null,
    "score": 4.0,
    "review": "影驰显卡驱动与工具，硬件玩家实用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "雷蛇 Synapse",
@@ -1747,7 +1884,8 @@
    "img": null,
    "score": 3.8,
    "review": "雷蛇外设驱动，云同步方便，稳定性口碑一般。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "罗技 G HUB",
@@ -1762,7 +1900,8 @@
    "img": null,
    "score": 3.9,
    "review": "罗技外设驱动，功能全但 bug 和占用常被吐槽。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "赛睿 GG",
@@ -1777,7 +1916,8 @@
    "img": null,
    "score": 4.0,
    "review": "赛睿外设驱动，界面现代功能够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "海盗船 iCUE",
@@ -1792,13 +1932,14 @@
    "img": null,
    "score": 3.9,
    "review": "海盗船灯效驱动，功能强占用高。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "CPU-Z",
    "c": "驱动硬件",
    "d": "CPU主板内存信息检测",
-   "u": "https://download.cpuid.com/cpu-z/cpu-z_2.14-en.exe",
+   "u": "https://download.cpuid.com/cpu-z/cpu-z_3.02.1-en.exe",
    "direct": true,
    "col": "#6A4C93",
    "i": "CPU",
@@ -1810,7 +1951,9 @@
    "imgs": [
     "https://www.cpuid.com/medias/images/nv_rtx_spark_cpuz_01.png",
     "https://www.cpuid.com/medias/images/nv_rtx_spark_cpuz_02.png"
-   ]
+   ],
+   "ver": "3.02.1",
+   "upd": "pinned"
   },
   {
    "n": "GPU-Z",
@@ -1829,7 +1972,8 @@
     "https://tpucdn.com/gpuz/screen1-v1797335573.gif",
     "https://tpucdn.com/gpuz/screen2-v1797335573.gif",
     "https://tpucdn.com/gpuz/screen3-v1797335573.gif"
-   ]
+   ],
+   "upd": "page"
   },
   {
    "n": "HWiNFO",
@@ -1844,13 +1988,14 @@
    "img": null,
    "score": 4.7,
    "review": "硬件监控信息最全，烤机看温度口碑好。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "AIDA64",
    "c": "驱动硬件",
    "d": "硬件检测与烤机",
-   "u": "https://download.aida64.com/aida64extreme760.exe",
+   "u": "https://download.aida64.com/aida64extreme850.exe",
    "direct": true,
    "col": "#F39C12",
    "i": "A64",
@@ -1864,7 +2009,9 @@
     "https://www.aida64.com/sites/default/files/screenshots/aida64-xe-detailed-summary_light.png",
     "https://www.aida64.com/sites/default/files/screenshots/aida64-xe-sensor-information_light.png",
     "https://www.aida64.com/sites/default/files/screenshots/aida64-cache-and-memory-benchmark.png"
-   ]
+   ],
+   "ver": "8.50",
+   "upd": "auto"
   },
   {
    "n": "微星 Afterburner",
@@ -1884,7 +2031,8 @@
     "https://storage-asset.msi.com/event/2020/vga/AfterburnerNew/images2/hardwareMonitor.png",
     "https://storage-asset.msi.com/event/2020/vga/AfterburnerNew/image/custFan-2022.png",
     "https://storage-asset.msi.com/event/2020/vga/AfterburnerNew/image/dos-info.png"
-   ]
+   ],
+   "upd": "page"
   },
   {
    "n": "火绒安全",
@@ -1904,7 +2052,8 @@
     "https://cdn-www.huorong.cn/Public/Uploads/uploadfile/images/20260318/PCduanpeitu2.png",
     "https://cdn-www.huorong.cn/Public/Uploads/uploadfile/images/20250729/gerenbanshoujiduanbeijing.png",
     "https://cdn-www.huorong.cn/Public/Uploads/uploadfile/images/20260318/peitu.png"
-   ]
+   ],
+   "upd": "auto"
   },
   {
    "n": "向日葵远程控制",
@@ -1924,7 +2073,8 @@
     "https://res1.orayimg.com/sunlogin/1.0/img/1a3062c.png",
     "https://res1.orayimg.com/sunlogin/1.0/img/b6fcc2e.png",
     "https://res1.orayimg.com/sunlogin/1.0/img/0cfe0bf.png"
-   ]
+   ],
+   "upd": "page"
   },
   {
    "n": "ToDesk",
@@ -1946,7 +2096,8 @@
     "https://todeskcdnspeed.todesk.com/2026120714595566205c5eae0ccc.png",
     "https://todeskcdnspeed.todesk.com/202612071141576620301f11de04.png",
     "https://todeskcdnspeed.todesk.com/202612071142206620303576c774.png"
-   ]
+   ],
+   "upd": "auto"
   },
   {
    "n": "Everything",
@@ -1963,7 +2114,9 @@
    "review": "秒搜全盘文件的神器，用过就回不去，口碑封神。",
    "imgs": [
     "https://www.voidtools.com/zh-cn/support/everything/Everything.Search.Window.png"
-   ]
+   ],
+   "upd": "pinned",
+   "ver": "1.4.1.1026"
   },
   {
    "n": "Geek Uninstaller",
@@ -1982,7 +2135,8 @@
     "https://geekuninstaller.com/assets/images/screen_1.png",
     "https://geekuninstaller.com/assets/images/screen_2.png",
     "https://geekuninstaller.com/assets/images/screen_5.png"
-   ]
+   ],
+   "upd": "auto"
   },
   {
    "n": "Dism++",
@@ -1997,7 +2151,9 @@
    "img": null,
    "score": 4.7,
    "review": "国产系统优化神器，清理和修复口碑极好。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "10.1.1002.1"
   },
   {
    "n": "PowerToys",
@@ -2016,7 +2172,9 @@
     "https://raw.githubusercontent.com/microsoft/PowerToys/main/doc/images/readme/pt-hero.light.png",
     "https://learn.microsoft.com/en-us/windows/powertoys/images/fancyzones/canvaseditor.png",
     "https://learn.microsoft.com/en-us/windows/powertoys/images/fancyzones/fancy-zones2.png"
-   ]
+   ],
+   "upd": "pinned",
+   "ver": "0.87.0"
   },
   {
    "n": "Windows Terminal",
@@ -2031,7 +2189,9 @@
    "img": null,
    "score": 4.1,
    "review": "微软新一代终端，小工具解决大问题。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "1.21.3231.0"
   },
   {
    "n": "Rufus",
@@ -2046,7 +2206,9 @@
    "img": null,
    "score": 4.8,
    "review": "做启动盘小巧快速，装机人手一个。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "4.6"
   },
   {
    "n": "Ventoy",
@@ -2061,7 +2223,9 @@
    "img": null,
    "score": 4.7,
    "review": "U 盘多系统启动神器，拖镜像就能装。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "1.0.99"
   },
   {
    "n": "微PE工具箱",
@@ -2076,7 +2240,8 @@
    "img": null,
    "score": 4.6,
    "review": "纯净 PE 系统口碑好，装机维护常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "傲梅分区助手",
@@ -2091,7 +2256,8 @@
    "img": null,
    "score": 4.3,
    "review": "分区调整上手友好，免费版够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Recuva",
@@ -2106,7 +2272,8 @@
    "img": null,
    "score": 4.3,
    "review": "误删文件恢复，系统折腾党常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "7-Zip",
@@ -2121,7 +2288,8 @@
    "img": null,
    "score": 4.8,
    "review": "免费开源压缩神器，无广告体积小，装机必装。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Bandizip",
@@ -2141,7 +2309,8 @@
     "https://en.bandisoft.com/bandizip/screenshots/imgs.en/01.png",
     "https://en.bandisoft.com/bandizip/screenshots/imgs.en/02.png",
     "https://en.bandisoft.com/bandizip/screenshots/imgs.en/11_preview.png"
-   ]
+   ],
+   "upd": "auto"
   },
   {
    "n": "WinRAR",
@@ -2158,7 +2327,8 @@
    "review": "老牌压缩软件，右键菜单深入人心，弹窗提醒注册。",
    "imgs": [
     "https://www.win-rar.com/fileadmin/images/common/winrar-gui.png"
-   ]
+   ],
+   "upd": "auto"
   },
   {
    "n": "PeaZip",
@@ -2173,7 +2343,9 @@
    "img": null,
    "score": 4.5,
    "review": "开源多格式压缩工具，日常办公很顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "10.0.0"
   },
   {
    "n": "NanaZip",
@@ -2188,7 +2360,9 @@
    "img": null,
    "score": 4.5,
    "review": "Win11风格开源压缩，日常办公很顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "3.1.1080.0"
   },
   {
    "n": "Foxit福昕阅读器",
@@ -2203,7 +2377,8 @@
    "img": null,
    "score": 4.1,
    "review": "轻量PDF阅读批注，文件处理效率工具，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Adobe Acrobat Reader",
@@ -2218,7 +2393,8 @@
    "img": null,
    "score": 4.1,
    "review": "Adobe官方PDF阅读器，文件处理效率工具，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Notepad++",
@@ -2233,7 +2409,9 @@
    "img": null,
    "score": 4.6,
    "review": "轻量文本编辑器老牌，打开大文件也稳。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "8.7.1"
   },
   {
    "n": "Typora",
@@ -2248,7 +2426,8 @@
    "img": null,
    "score": 4.6,
    "review": "所见即所得的 Markdown 编辑器，写作体验口碑很好。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Obsidian",
@@ -2267,7 +2446,9 @@
     "https://obsidian.md/images/banner.png",
     "https://obsidian.md/images/canvas/canvas-hero.png",
     "https://obsidian.md/images/publish-example-dark.png"
-   ]
+   ],
+   "upd": "pinned",
+   "ver": "1.7.7"
   },
   {
    "n": "Snipaste",
@@ -2282,7 +2463,8 @@
    "img": null,
    "score": 4.8,
    "review": "截图贴图神器，免费版就够强，口碑常年靠前。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "PixPin",
@@ -2297,7 +2479,9 @@
    "img": null,
    "score": 4.7,
    "review": "国产截图工具新秀，长截图和贴图都顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "1.9.5.0"
   },
   {
    "n": "ShareX",
@@ -2312,7 +2496,9 @@
    "img": null,
    "score": 4.6,
    "review": "开源截图录屏全能手，功能强但设置偏复杂。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "17.0.0"
   },
   {
    "n": "Photoshop",
@@ -2327,7 +2513,8 @@
    "img": null,
    "score": 4.7,
    "review": "图像处理行业标准，功能无可替代，订阅偏贵。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Illustrator",
@@ -2342,7 +2529,8 @@
    "img": null,
    "score": 4.6,
    "review": "矢量设计标杆，和 PS 一套生态。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Premiere Pro",
@@ -2357,7 +2545,8 @@
    "img": null,
    "score": 4.6,
    "review": "专业剪辑标杆，生态强，订阅价格是门槛。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "After Effects",
@@ -2372,7 +2561,8 @@
    "img": null,
    "score": 4.6,
    "review": "特效合成行业标准，学习曲线陡峭。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "DaVinci Resolve",
@@ -2391,7 +2581,8 @@
     "https://images.blackmagicdesign.com/images/products/davinciresolve/overview/downloadfree/downloadfree-xl.jpg?_v=1774914588",
     "https://images.blackmagicdesign.com/images/products/davinciresolve/overview/collaboration/collaboration-lg.jpg?_v=1774848258",
     "https://images.blackmagicdesign.com/images/products/davinciresolve/overview/color/color-xl@2x.jpg?_v=1774908602"
-   ]
+   ],
+   "upd": "page"
   },
   {
    "n": "稿定设计",
@@ -2406,7 +2597,8 @@
    "img": null,
    "score": 4.2,
    "review": "国产在线设计，电商和新媒体模板多。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "美图秀秀",
@@ -2421,7 +2613,8 @@
    "img": null,
    "score": 4.2,
    "review": "修图国民应用，功能全，会员推广偏多。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Canva可画",
@@ -2436,7 +2629,8 @@
    "img": null,
    "score": 4.4,
    "review": "在线设计模板丰富，非设计师做图神器。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Figma",
@@ -2455,7 +2649,8 @@
     "https://cdn.sanity.io/images/599r6htc/regionalized/b08d37520f7d5ad8d6562975b5932dd2d9a862bb-1200x630.gif?w=1200&q=70&fit=max&auto=format",
     "https://cdn.sanity.io/images/599r6htc/regionalized/b87135e6a9c3ac94f0a433889659b3434086682e-656x816.png?q=75&fit=max&auto=format&dpr=2",
     "https://cdn.sanity.io/images/599r6htc/regionalized/55e1130298788b5d059c311fcc01437142024bd5-992x1232.png?q=75&fit=max&auto=format&dpr=0.75"
-   ]
+   ],
+   "upd": "auto"
   },
   {
    "n": "Blender",
@@ -2470,7 +2665,8 @@
    "img": null,
    "score": 4.8,
    "review": "开源 3D 全能王，免费做到这个程度口碑封神。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "3ds Max",
@@ -2485,7 +2681,8 @@
    "img": null,
    "score": 4.4,
    "review": "建筑和游戏建模老牌，插件多学习资料全。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "AutoCAD",
@@ -2500,7 +2697,8 @@
    "img": null,
    "score": 4.5,
    "review": "工程制图行业标准，老工程师人手一个。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "SketchUp",
@@ -2515,7 +2713,8 @@
    "img": null,
    "score": 4.4,
    "review": "建筑草图建模上手快，插件生态丰富。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "VS Code",
@@ -2535,7 +2734,8 @@
     "https://code.visualstudio.com/assets/images/product-screenshot.png",
     "https://code.visualstudio.com/assets/blogs/2026/12/01/inline_suggestions_technical_report.png",
     "https://code.visualstudio.com/assets/branding/code-stable.png"
-   ]
+   ],
+   "upd": "auto"
   },
   {
    "n": "Visual Studio",
@@ -2550,7 +2750,8 @@
    "img": null,
    "score": 4.6,
    "review": "微软 IDE 全家桶，.NET 开发标杆，体积偏大。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "IntelliJ IDEA",
@@ -2565,7 +2766,8 @@
    "img": null,
    "score": 4.7,
    "review": "Java 开发 IDE 标杆，智能提示口碑极好。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "PyCharm",
@@ -2580,7 +2782,8 @@
    "img": null,
    "score": 4.6,
    "review": "Python IDE 代表，专业版功能全。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "WebStorm",
@@ -2595,7 +2798,8 @@
    "img": null,
    "score": 4.4,
    "review": "JetBrains前端开发IDE，开发者工具口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Android Studio",
@@ -2610,7 +2814,8 @@
    "img": null,
    "score": 4.4,
    "review": "安卓开发官方 IDE，功能全但吃配置。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Git",
@@ -2628,7 +2833,9 @@
    "imgs": [
     "https://git-scm.com/images/branching-illustration@2x.png",
     "https://git-scm.com/images/progit2.png"
-   ]
+   ],
+   "upd": "pinned",
+   "ver": "2.47.1.2"
   },
   {
    "n": "GitHub Desktop",
@@ -2643,7 +2850,8 @@
    "img": null,
    "score": 4.4,
    "review": "图形化 Git 上手友好，复杂操作还得命令行。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Node.js",
@@ -2658,7 +2866,9 @@
    "img": null,
    "score": 4.5,
    "review": "JavaScript运行环境，开发者工具口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "22.12.0"
   },
   {
    "n": "Python",
@@ -2673,7 +2883,9 @@
    "img": null,
    "score": 4.5,
    "review": "Python语言官方安装包，写代码做项目够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "3.13.1"
   },
   {
    "n": "Java JDK 21",
@@ -2688,7 +2900,8 @@
    "img": null,
    "score": 4.3,
    "review": "微软OpenJDK 21，写代码做项目够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Docker Desktop",
@@ -2706,7 +2919,8 @@
    "imgs": [
     "https://www.docker.com/app/uploads/2025/05/DD-hiroko-2048x1285.png",
     "https://www.docker.com/app/uploads/brand/social/docker-og-default.png"
-   ]
+   ],
+   "upd": "auto"
   },
   {
    "n": "Postman",
@@ -2721,7 +2935,8 @@
    "img": null,
    "score": 4.5,
    "review": "接口调试老牌工具，团队协作功能全。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Xshell",
@@ -2736,7 +2951,8 @@
    "img": null,
    "score": 4.4,
    "review": "SSH 终端老牌，家庭版免费口碑不错。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "FinalShell",
@@ -2751,7 +2967,8 @@
    "img": null,
    "score": 4.3,
    "review": "国产 SSH 工具，界面现代功能全。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "MobaXterm",
@@ -2766,7 +2983,9 @@
    "img": null,
    "score": 4.5,
    "review": "多合一远程终端工具箱，写代码做项目够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "24.4"
   },
   {
    "n": "Navicat Premium",
@@ -2781,7 +3000,8 @@
    "img": null,
    "score": 4.4,
    "review": "数据库管理界面友好，授权价格偏高。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "DBeaver",
@@ -2796,7 +3016,8 @@
    "img": null,
    "score": 4.6,
    "review": "开源数据库工具全能手，免费版就很强。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "MySQL",
@@ -2811,7 +3032,9 @@
    "img": null,
    "score": 4.2,
    "review": "MySQL官方安装器，写代码做项目够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "8.4.9"
   },
   {
    "n": "VMware Workstation",
@@ -2826,7 +3049,8 @@
    "img": null,
    "score": 4.5,
    "review": "虚拟机老牌标杆，稳定性口碑好。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "VirtualBox",
@@ -2841,7 +3065,9 @@
    "img": null,
    "score": 4.3,
    "review": "开源免费虚拟机，性能稍逊但够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "7.1.4"
   },
   {
    "n": "AnythingLLM",
@@ -2856,7 +3082,8 @@
    "img": null,
    "score": 4.1,
    "review": "本地知识库AI问答工具，同类 AI 里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "ChatGPT",
@@ -2871,7 +3098,8 @@
    "img": null,
    "score": 4.7,
    "review": "AI 对话标杆，能力口碑领先，国内使用有门槛。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Chatbox",
@@ -2886,7 +3114,9 @@
    "img": null,
    "score": 4.1,
    "review": "多模型AI对话桌面客户端，尝鲜和提效都值得试。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "1.25.2"
   },
   {
    "n": "Cherry Studio",
@@ -2901,7 +3131,9 @@
    "img": null,
    "score": 4.4,
    "review": "多模型AI对话桌面客户端，AI 工具口碑中上，效果看场景。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "2.2.12"
   },
   {
    "n": "Claude",
@@ -2916,7 +3148,9 @@
    "img": null,
    "score": 4.7,
    "review": "长文本和编程口碑极好，AI 助手第一梯队。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "19.39161.7"
   },
   {
    "n": "ComfyUI",
@@ -2931,7 +3165,8 @@
    "img": null,
    "score": 4.4,
    "review": "节点式AI绘画工作流工具，同类 AI 里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Jan",
@@ -2946,7 +3181,9 @@
    "img": null,
    "score": 4.6,
    "review": "开源本地AI对话客户端，同类 AI 里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "0.8.8"
   },
   {
    "n": "Kimi",
@@ -2961,7 +3198,9 @@
    "img": null,
    "score": 4.4,
    "review": "长文本阅读是强项，国产 AI 助手口碑靠前。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "3.2.15"
   },
   {
    "n": "LM Studio",
@@ -2976,7 +3215,8 @@
    "img": null,
    "score": 4.2,
    "review": "本地大模型运行与聊天工具，同类 AI 里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Microsoft Copilot",
@@ -2991,7 +3231,8 @@
    "img": null,
    "score": 4.2,
    "review": "微软AI智能助手，尝鲜和提效都值得试。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Ollama",
@@ -3006,7 +3247,8 @@
    "img": null,
    "score": 4.3,
    "review": "本地运行大语言模型工具，尝鲜和提效都值得试。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Perplexity",
@@ -3021,7 +3263,8 @@
    "img": null,
    "score": 4.5,
    "review": "AI搜索与问答引擎，尝鲜和提效都值得试。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Stable Diffusion WebUI",
@@ -3036,7 +3279,8 @@
    "img": null,
    "score": 4.4,
    "review": "开源AI绘画Web界面，同类 AI 里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "腾讯元宝",
@@ -3051,7 +3295,9 @@
    "img": null,
    "score": 4.2,
    "review": "腾讯 AI 助手，接入微信生态是特色。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "2.99.0.607"
   },
   {
    "n": "豆包",
@@ -3066,7 +3312,9 @@
    "img": null,
    "score": 4.4,
    "review": "字节 AI 助手，语音和日常问答口碑不错。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "2.9.7"
   },
   {
    "n": "通义千问",
@@ -3081,7 +3329,9 @@
    "img": null,
    "score": 4.3,
    "review": "阿里大模型助手，办公和编程场景够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "2.3.1"
   },
   {
    "n": "123云盘",
@@ -3096,7 +3346,9 @@
    "img": null,
    "score": 3.9,
    "review": "国产云盘，支持大文件分享与下载，下载存储够用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "3.3.6"
   },
   {
    "n": "AirPortal",
@@ -3111,7 +3363,8 @@
    "img": null,
    "score": 3.9,
    "review": "跨设备文件传输与分享工具，日常传文件存资源顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Aria2",
@@ -3126,7 +3379,9 @@
    "img": null,
    "score": 3.9,
    "review": "轻量命令行多协议下载工具，下载存储够用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "1.37.0"
   },
   {
    "n": "BitComet比特彗星",
@@ -3141,7 +3396,8 @@
    "img": null,
    "score": 3.9,
    "review": "国产BT下载工具，支持长效种子，下载存储够用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Box",
@@ -3156,7 +3412,8 @@
    "img": null,
    "score": 4.4,
    "review": "企业级云存储与文件协作平台，日常传文件存资源顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Deluge",
@@ -3171,7 +3428,8 @@
    "img": null,
    "score": 4.2,
    "review": "开源BT下载客户端，支持插件扩展，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Dropbox",
@@ -3186,7 +3444,8 @@
    "img": null,
    "score": 4.4,
    "review": "云同步老牌标杆，国内使用受网络限制。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Filen",
@@ -3201,7 +3460,9 @@
    "img": null,
    "score": 4.0,
    "review": "端到端加密云存储服务，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "3.0.55"
   },
   {
    "n": "Google Drive云端硬盘",
@@ -3216,7 +3477,8 @@
    "img": null,
    "score": 4.1,
    "review": "谷歌云存储与文档协作服务，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Jottacloud",
@@ -3231,7 +3493,8 @@
    "img": null,
    "score": 4.1,
    "review": "挪威云存储与备份服务，日常传文件存资源顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Koofr",
@@ -3246,7 +3509,8 @@
    "img": null,
    "score": 3.8,
    "review": "欧洲云存储，支持多云盘聚合，日常传文件存资源顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "MEGA",
@@ -3261,7 +3525,8 @@
    "img": null,
    "score": 4.3,
    "review": "注重隐私的云存储，免费空间较大，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Motrix",
@@ -3276,7 +3541,9 @@
    "img": null,
    "score": 4.4,
    "review": "开源全能下载器，界面清爽口碑不错。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "2.7.2"
   },
   {
    "n": "Neat Download Manager",
@@ -3291,7 +3558,8 @@
    "img": null,
    "score": 4.1,
    "review": "多线程下载管理器，支持浏览器集成，日常传文件存资源顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Nextcloud",
@@ -3306,7 +3574,9 @@
    "img": null,
    "score": 4.4,
    "review": "开源自建云盘与协作平台，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "3.16.6"
   },
   {
    "n": "OneDrive",
@@ -3321,7 +3591,8 @@
    "img": null,
    "score": 4.3,
    "review": "系统自带云盘，和 Office 联动方便，国内速度看网络。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "PikPak",
@@ -3336,7 +3607,8 @@
    "img": null,
    "score": 4.1,
    "review": "支持云下载的网盘服务，下载存储够用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Proton Drive",
@@ -3351,7 +3623,8 @@
    "img": null,
    "score": 3.8,
    "review": "Proton推出的加密云存储，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Resilio Sync",
@@ -3366,7 +3639,8 @@
    "img": null,
    "score": 4.0,
    "review": "基于P2P的文件同步工具，下载存储够用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Seafile",
@@ -3381,7 +3655,9 @@
    "img": null,
    "score": 4.4,
    "review": "开源文件同步与共享平台，可自建，下载存储够用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "9.0.22"
   },
   {
    "n": "Sync.com",
@@ -3396,7 +3672,9 @@
    "img": null,
    "score": 4.2,
    "review": "注重隐私的端到端加密云存储，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "5.0.41"
   },
   {
    "n": "Syncthing",
@@ -3411,7 +3689,9 @@
    "img": null,
    "score": 4.3,
    "review": "开源去中心化文件同步工具，下载存储够用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "2.2.0"
   },
   {
    "n": "TeraBox",
@@ -3426,7 +3706,8 @@
    "img": null,
    "score": 3.9,
    "review": "大容量云存储服务，日常传文件存资源顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Transmission",
@@ -3441,7 +3722,9 @@
    "img": null,
    "score": 4.2,
    "review": "开源轻量BT下载客户端，日常传文件存资源顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "4.1.4"
   },
   {
    "n": "Tresorit",
@@ -3456,7 +3739,8 @@
    "img": null,
    "score": 4.0,
    "review": "端到端加密的企业云存储，日常传文件存资源顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "XDown",
@@ -3471,7 +3755,9 @@
    "img": null,
    "score": 4.3,
    "review": "国产下载工具，支持BT与磁力链接，日常传文件存资源顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "2.0.9.5"
   },
   {
    "n": "eMule电驴",
@@ -3486,7 +3772,9 @@
    "img": null,
    "score": 4.4,
    "review": "经典P2P文件共享客户端，日常传文件存资源顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "0.72"
   },
   {
    "n": "iCloud for Windows",
@@ -3501,7 +3789,8 @@
    "img": null,
    "score": 4.1,
    "review": "苹果云服务Windows客户端，同步照片与文件，日常传文件存资源顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "pCloud",
@@ -3516,7 +3805,8 @@
    "img": null,
    "score": 4.3,
    "review": "瑞士云存储，支持终身版计划，日常传文件存资源顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "uTorrent",
@@ -3531,7 +3821,8 @@
    "img": null,
    "score": 3.3,
    "review": "曾经的 BT 神器，广告捆绑让口碑崩塌。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Axure RP",
@@ -3546,7 +3837,8 @@
    "img": null,
    "score": 4.3,
    "review": "专业原型设计软件，功能扎实，适合对应场景。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "ClickUp",
@@ -3561,7 +3853,8 @@
    "img": null,
    "score": 4.1,
    "review": "一体化项目管理平台，办公协作口碑中上，够日常用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "FlowUs",
@@ -3576,7 +3869,8 @@
    "img": null,
    "score": 3.9,
    "review": "新一代知识管理与协作平台，办公协作口碑中上，够日常用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Google Docs",
@@ -3591,7 +3885,8 @@
    "img": null,
    "score": 4.2,
    "review": "谷歌在线文档编辑，办公协作口碑中上，够日常用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Google Sheets",
@@ -3606,7 +3901,8 @@
    "img": null,
    "score": 3.8,
    "review": "谷歌在线电子表格，办公协作口碑中上，够日常用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Google Slides",
@@ -3621,7 +3917,8 @@
    "img": null,
    "score": 3.9,
    "review": "谷歌在线演示文稿，团队用起来顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Joplin",
@@ -3636,7 +3933,9 @@
    "img": null,
    "score": 4.3,
    "review": "开源笔记与待办软件，功能扎实，学习成本不高。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "3.7.27"
   },
   {
    "n": "LibreOffice",
@@ -3651,7 +3950,9 @@
    "img": null,
    "score": 4.6,
    "review": "开源免费办公套件，功能扎实，学习成本不高。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "26.8.4"
   },
   {
    "n": "Logseq",
@@ -3666,7 +3967,9 @@
    "img": null,
    "score": 4.6,
    "review": "开源双链知识管理笔记，功能扎实，学习成本不高。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "2.0.4"
   },
   {
    "n": "Microsoft 365",
@@ -3681,7 +3984,8 @@
    "img": null,
    "score": 4.4,
    "review": "正版 Office 全家桶，功能最全，订阅价格是主要门槛。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Microsoft Project",
@@ -3696,7 +4000,8 @@
    "img": null,
    "score": 4.0,
    "review": "微软项目管理软件，办公协作口碑中上，够日常用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Microsoft Visio",
@@ -3711,7 +4016,8 @@
    "img": null,
    "score": 4.0,
    "review": "微软流程图与图表软件，办公协作口碑中上，够日常用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "MindManager",
@@ -3726,7 +4032,8 @@
    "img": null,
    "score": 4.5,
    "review": "专业思维导图软件，团队用起来顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Miro",
@@ -3741,7 +4048,8 @@
    "img": null,
    "score": 4.3,
    "review": "在线协作白板平台，办公协作口碑中上，够日常用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "ONLYOFFICE",
@@ -3756,7 +4064,8 @@
    "img": null,
    "score": 4.2,
    "review": "在线文档协作办公套件，功能扎实，学习成本不高。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Odoo",
@@ -3771,7 +4080,8 @@
    "img": null,
    "score": 4.3,
    "review": "开源企业管理ERP套件，办公协作口碑中上，够日常用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "OneNote",
@@ -3786,7 +4096,8 @@
    "img": null,
    "score": 4.3,
    "review": "微软云笔记软件，功能扎实，学习成本不高。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Oracle NetSuite",
@@ -3801,7 +4112,8 @@
    "img": null,
    "score": 4.3,
    "review": "甲骨文云ERP系统，团队用起来顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "SAP Business One",
@@ -3816,7 +4128,8 @@
    "img": null,
    "score": 4.2,
    "review": "SAP中小企业ERP系统，团队用起来顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Teambition",
@@ -3831,7 +4144,9 @@
    "img": null,
    "score": 4.3,
    "review": "阿里旗下团队协作平台，团队用起来顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "2.0.3"
   },
   {
    "n": "Todoist",
@@ -3846,7 +4161,9 @@
    "img": null,
    "score": 3.9,
    "review": "跨平台任务清单管理，团队用起来顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "9.37.0"
   },
   {
    "n": "Trello",
@@ -3861,7 +4178,8 @@
    "img": null,
    "score": 4.1,
    "review": "看板式项目协作工具，功能扎实，学习成本不高。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Wolai",
@@ -3876,7 +4194,8 @@
    "img": null,
    "score": 3.7,
    "review": "我来在线笔记与知识库，办公协作口碑中上，够日常用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Worktile",
@@ -3891,7 +4210,9 @@
    "img": null,
    "score": 4.4,
    "review": "企业项目协作平台，团队用起来顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "9.0.0"
   },
   {
    "n": "XMind",
@@ -3912,7 +4233,8 @@
     "https://xmind.cn/hp/assets/static-agent-v1/present-slide-cn-6e07ef807b.webp",
     "https://xmind.com/hp/assets/ways-latest/creating-desktop.webp",
     "https://xmind.cn/hp/assets/static-banner-v1/terminal.webp"
-   ]
+   ],
+   "upd": "page"
   },
   {
    "n": "diagrams.net",
@@ -3927,7 +4249,9 @@
    "img": null,
    "score": 4.1,
    "review": "免费流程图绘制工具Draw.io，办公协作口碑中上，够日常用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "33.0.9"
   },
   {
    "n": "为知笔记",
@@ -3942,7 +4266,8 @@
    "img": null,
    "score": 4.3,
    "review": "国产云笔记软件，团队用起来顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "亿图图示",
@@ -3957,7 +4282,8 @@
    "img": null,
    "score": 4.2,
    "review": "国产流程图与绘图软件，功能扎实，学习成本不高。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "亿图脑图",
@@ -3972,7 +4298,8 @@
    "img": null,
    "score": 4.5,
    "review": "国产思维导图软件，功能扎实，学习成本不高。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "墨刀",
@@ -3987,7 +4314,8 @@
    "img": null,
    "score": 4.1,
    "review": "在线原型设计工具，设计作图口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "幕布",
@@ -4002,7 +4330,8 @@
    "img": null,
    "score": 4.1,
    "review": "大纲式笔记与思维导图工具，功能扎实，学习成本不高。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "思源笔记",
@@ -4017,7 +4346,9 @@
    "img": null,
    "score": 4.2,
    "review": "本地优先双链笔记软件，团队用起来顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "3.9.1"
   },
   {
    "n": "旺店通ERP",
@@ -4032,7 +4363,8 @@
    "img": null,
    "score": 4.0,
    "review": "电商ERP与仓储管理，开店运营够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "永中Office",
@@ -4047,7 +4379,8 @@
    "img": null,
    "score": 3.9,
    "review": "国产办公软件套件，团队用起来顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "滴答清单",
@@ -4062,7 +4395,8 @@
    "img": null,
    "score": 4.3,
    "review": "待办事项与日程管理，功能扎实，学习成本不高。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "禅道",
@@ -4077,7 +4411,8 @@
    "img": null,
    "score": 3.8,
    "review": "国产项目管理软件，团队用起来顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "聚水潭ERP",
@@ -4092,7 +4427,8 @@
    "img": null,
    "score": 4.0,
    "review": "电商ERP订单仓储管理，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "蓝湖",
@@ -4107,7 +4443,8 @@
    "img": null,
    "score": 4.5,
    "review": "产品设计协作与交付平台，设计作图口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "语雀",
@@ -4122,7 +4459,9 @@
    "img": null,
    "score": 3.9,
    "review": "阿里旗下知识库与文档协作，团队用起来顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "4.2.7"
   },
   {
    "n": "速达软件",
@@ -4137,7 +4476,8 @@
    "img": null,
    "score": 4.2,
    "review": "中小企业进销存与财务软件，功能扎实，学习成本不高。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "鼎捷软件",
@@ -4152,7 +4492,8 @@
    "img": null,
    "score": 4.2,
    "review": "企业ERP与数字化方案，功能扎实，学习成本不高。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Adobe Express",
@@ -4167,7 +4508,8 @@
    "img": null,
    "score": 4.4,
    "review": "快速制作海报与社交媒体图，设计作图口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Adobe InDesign",
@@ -4182,7 +4524,8 @@
    "img": null,
    "score": 4.1,
    "review": "专业排版与印刷出版设计，功能扎实，适合对应场景。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Affinity Designer",
@@ -4197,7 +4540,8 @@
    "img": null,
    "score": 4.1,
    "review": "矢量插画与品牌设计，功能扎实，适合对应场景。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Affinity Photo",
@@ -4212,7 +4556,8 @@
    "img": null,
    "score": 4.3,
    "review": "专业照片编辑与合成，设计师工具箱常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Affinity Publisher",
@@ -4227,7 +4572,8 @@
    "img": null,
    "score": 4.2,
    "review": "专业排版与出版物设计，设计师工具箱常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "ArtRage",
@@ -4242,7 +4588,8 @@
    "img": null,
    "score": 4.5,
    "review": "仿真实绘画创作软件，设计师工具箱常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Autodesk Maya",
@@ -4257,7 +4604,8 @@
    "img": null,
    "score": 4.4,
    "review": "专业三维建模动画与特效，设计师工具箱常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Autodesk Revit",
@@ -4272,7 +4620,8 @@
    "img": null,
    "score": 4.0,
    "review": "建筑信息模型BIM设计软件，功能扎实，适合对应场景。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Autodesk SketchBook",
@@ -4287,7 +4636,8 @@
    "img": null,
    "score": 4.5,
    "review": "数字素描与绘画软件，设计师工具箱常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "CATIA",
@@ -4302,7 +4652,8 @@
    "img": null,
    "score": 4.4,
    "review": "高端三维设计与产品工程，设计师工具箱常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Cinema 4D",
@@ -4317,7 +4668,8 @@
    "img": null,
    "score": 4.4,
    "review": "三维建模动画与动态设计，设计师工具箱常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Clip Studio Paint",
@@ -4332,7 +4684,8 @@
    "img": null,
    "score": 4.1,
    "review": "漫画插画专业绘画软件，设计作图口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Corel Painter",
@@ -4347,7 +4700,8 @@
    "img": null,
    "score": 4.2,
    "review": "专业数字绘画与自然笔触，设计作图口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "CorelDRAW",
@@ -4362,7 +4716,8 @@
    "img": null,
    "score": 4.1,
    "review": "矢量绘图与平面设计套件，设计作图口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Creo",
@@ -4377,7 +4732,8 @@
    "img": null,
    "score": 4.4,
    "review": "参数化三维CAD设计软件，设计作图口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "DxO PhotoLab",
@@ -4392,7 +4748,8 @@
    "img": null,
    "score": 4.1,
    "review": "专业RAW降噪与镜头校正，功能扎实，适合对应场景。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Enscape",
@@ -4407,7 +4764,8 @@
    "img": null,
    "score": 4.4,
    "review": "建筑实时渲染与虚拟漫游，设计作图口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "FireAlpaca",
@@ -4422,7 +4780,8 @@
    "img": null,
    "score": 4.7,
    "review": "免费轻量数字绘画软件，设计作图口碑很好。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "GIMP",
@@ -4437,7 +4796,9 @@
    "img": null,
    "score": 4.6,
    "review": "免费开源图像编辑软件，设计师工具箱常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "3.2.8"
   },
   {
    "n": "Godot",
@@ -4452,7 +4813,9 @@
    "img": null,
    "score": 4.4,
    "review": "免费开源游戏开发引擎，开发者工具口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "4.8"
   },
   {
    "n": "Inkscape",
@@ -4467,7 +4830,9 @@
    "img": null,
    "score": 4.2,
    "review": "免费开源矢量绘图软件，设计作图口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "1.4.4"
   },
   {
    "n": "Krita",
@@ -4482,7 +4847,9 @@
    "img": null,
    "score": 4.2,
    "review": "免费开源数字绘画软件，设计师工具箱常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "5.3.5"
   },
   {
    "n": "Luminar Neo",
@@ -4497,7 +4864,8 @@
    "img": null,
    "score": 4.3,
    "review": "AI照片增强与调色工具，功能扎实，适合对应场景。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Lumion",
@@ -4512,7 +4880,8 @@
    "img": null,
    "score": 4.0,
    "review": "建筑三维实时渲染软件，功能扎实，适合对应场景。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "MasterGo",
@@ -4527,7 +4896,8 @@
    "img": null,
    "score": 4.2,
    "review": "国产在线UI设计协作工具，功能扎实，适合对应场景。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "MediBang Paint",
@@ -4542,7 +4912,9 @@
    "img": null,
    "score": 4.6,
    "review": "免费漫画插画绘画软件，功能扎实，适合对应场景。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "29.1"
   },
   {
    "n": "Paint.NET",
@@ -4557,7 +4929,9 @@
    "img": null,
    "score": 4.3,
    "review": "轻量免费的图像编辑工具，设计作图口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "5.2.1"
   },
   {
    "n": "PaintTool SAI",
@@ -4572,7 +4946,8 @@
    "img": null,
    "score": 4.5,
    "review": "轻量流畅的数字绘画软件，功能扎实，适合对应场景。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Pixso",
@@ -4587,7 +4962,9 @@
    "img": null,
    "score": 3.9,
    "review": "国产在线设计与原型协作工具，设计师工具箱常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "2.3.5"
   },
   {
    "n": "RPG Maker MZ",
@@ -4602,7 +4979,8 @@
    "img": null,
    "score": 4.1,
    "review": "角色扮演游戏制作工具，同类工具里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "RawTherapee",
@@ -4617,7 +4995,9 @@
    "img": null,
    "score": 4.3,
    "review": "免费开源RAW照片处理软件，设计师工具箱常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "5.13"
   },
   {
    "n": "Rebelle",
@@ -4632,7 +5012,8 @@
    "img": null,
    "score": 4.5,
    "review": "模拟真实水彩油画绘画，设计师工具箱常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Scribus",
@@ -4647,7 +5028,8 @@
    "img": null,
    "score": 4.1,
    "review": "免费开源桌面排版软件，设计作图口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Siemens NX",
@@ -4662,7 +5044,8 @@
    "img": null,
    "score": 4.4,
    "review": "西门子三维设计与制造软件，设计师工具箱常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "SolidWorks",
@@ -4677,7 +5060,8 @@
    "img": null,
    "score": 4.5,
    "review": "机械设计标杆，装配和工程图口碑好。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Substance 3D Painter",
@@ -4692,7 +5076,8 @@
    "img": null,
    "score": 4.1,
    "review": "三维模型材质纹理绘制，设计作图口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Topaz Gigapixel",
@@ -4707,7 +5092,8 @@
    "img": null,
    "score": 4.0,
    "review": "AI图片无损放大工具，功能扎实，适合对应场景。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Topaz Photo AI",
@@ -4722,7 +5108,8 @@
    "img": null,
    "score": 4.4,
    "review": "AI照片降噪锐化与放大，功能扎实，适合对应场景。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Unity",
@@ -4737,7 +5124,8 @@
    "img": null,
    "score": 4.5,
    "review": "游戏引擎双雄之一，独立开发口碑好。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Unreal Engine",
@@ -4752,7 +5140,8 @@
    "img": null,
    "score": 4.6,
    "review": "画面天花板级引擎，学习门槛高。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "V-Ray",
@@ -4767,7 +5156,8 @@
    "img": null,
    "score": 4.2,
    "review": "专业三维渲染引擎，设计作图口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "ZBrush",
@@ -4782,7 +5172,8 @@
    "img": null,
    "score": 4.1,
    "review": "专业数字雕刻建模软件，功能扎实，适合对应场景。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "darktable",
@@ -4797,7 +5188,9 @@
    "img": null,
    "score": 4.4,
    "review": "免费开源RAW照片后期处理，功能扎实，适合对应场景。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "5.8.0"
   },
   {
    "n": "中望CAD",
@@ -4812,7 +5205,8 @@
    "img": null,
    "score": 4.0,
    "review": "国产二维三维CAD设计软件，设计师工具箱常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "即时设计",
@@ -4827,7 +5221,8 @@
    "img": null,
    "score": 4.2,
    "review": "国产在线UI设计协作平台，设计师工具箱常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "天正CAD",
@@ -4842,7 +5237,8 @@
    "img": null,
    "score": 4.4,
    "review": "建筑专业CAD辅助设计软件，设计师工具箱常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "浩辰CAD",
@@ -4857,7 +5253,8 @@
    "img": null,
    "score": 4.0,
    "review": "国产CAD绘图设计软件，设计作图口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "醒图",
@@ -4872,7 +5269,9 @@
    "img": null,
    "score": 4.3,
    "review": "修图滤镜口碑好，年轻人爱用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "2.7.2"
   },
   {
    "n": "Grammarly",
@@ -4887,7 +5286,8 @@
    "img": null,
    "score": 4.4,
    "review": "英文语法检查与写作助手，学习场景实用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "学而思网校",
@@ -4902,7 +5302,8 @@
    "img": null,
    "score": 4.1,
    "review": "在线教育老牌，课程体系成熟。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "猿辅导",
@@ -4917,7 +5318,9 @@
    "img": null,
    "score": 4.0,
    "review": "在线辅导品牌，营销声量大。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "7.38.1.764"
   },
   {
    "n": "腾讯翻译君",
@@ -4932,7 +5335,8 @@
    "img": null,
    "score": 4.3,
    "review": "腾讯多语言在线翻译服务，学生党够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "讯飞听见",
@@ -4947,7 +5351,8 @@
    "img": null,
    "score": 4.0,
    "review": "科大讯飞语音转文字服务，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "驾考宝典",
@@ -4962,7 +5367,8 @@
    "img": null,
    "score": 4.3,
    "review": "驾考刷题国民应用，题库全。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "AVG",
@@ -4977,7 +5383,8 @@
    "img": null,
    "score": 4.2,
    "review": "免费杀毒与电脑优化软件，安全清理够用，注意安装时别勾推广。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "AdwCleaner",
@@ -4992,7 +5399,8 @@
    "img": null,
    "score": 4.1,
    "review": "专清广告软件与浏览器劫持的工具，防护清理口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Avast",
@@ -5007,7 +5415,8 @@
    "img": null,
    "score": 4.2,
    "review": "免费杀毒软件，全球用户众多，防护清理口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "BCUninstaller",
@@ -5022,7 +5431,9 @@
    "img": null,
    "score": 4.1,
    "review": "开源批量卸载工具，防护清理口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "6.3.0"
   },
   {
    "n": "Bitdefender",
@@ -5037,7 +5448,8 @@
    "img": null,
    "score": 4.5,
    "review": "防护能力常年靠前，界面对新手也友好。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "BleachBit",
@@ -5052,7 +5464,9 @@
    "img": null,
    "score": 4.3,
    "review": "开源系统清理工具，保护隐私，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "6.0.6"
   },
   {
    "n": "CCleaner",
@@ -5067,7 +5481,8 @@
    "img": null,
    "score": 3.6,
    "review": "曾经的清理神器，近几年捆绑推广让口碑打折。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "ESET NOD32",
@@ -5082,7 +5497,8 @@
    "img": null,
    "score": 4.5,
    "review": "轻量安静的杀毒软件，老用户忠诚度很高。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "F-Secure",
@@ -5097,7 +5513,8 @@
    "img": null,
    "score": 4.3,
    "review": "芬兰杀毒与隐私保护软件，安全清理够用，注意安装时别勾推广。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Glary Utilities",
@@ -5112,7 +5529,8 @@
    "img": null,
    "score": 4.1,
    "review": "系统优化与清理工具集，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "HiBit Uninstaller",
@@ -5127,7 +5545,9 @@
    "img": null,
    "score": 4.3,
    "review": "免费卸载与系统优化工具，防护清理口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "4.0.10"
   },
   {
    "n": "IObit Uninstaller",
@@ -5142,7 +5562,8 @@
    "img": null,
    "score": 3.4,
    "review": "卸载功能还行，但推广捆绑争议一直不少。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Malwarebytes",
@@ -5157,7 +5578,8 @@
    "img": null,
    "score": 4.4,
    "review": "专杀流氓软件和木马口碑好，常作第二道防线。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "McAfee迈克菲",
@@ -5172,7 +5594,8 @@
    "img": null,
    "score": 4.1,
    "review": "老牌杀毒与安全防护软件，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Norton诺顿",
@@ -5187,7 +5610,8 @@
    "img": null,
    "score": 4.0,
    "review": "老牌杀毒与网络安全软件，安全清理够用，注意安装时别勾推广。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "PrivaZer",
@@ -5202,7 +5626,8 @@
    "img": null,
    "score": 4.3,
    "review": "深度清理隐私痕迹的工具，安全清理够用，注意安装时别勾推广。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Revo Uninstaller",
@@ -5217,7 +5642,8 @@
    "img": null,
    "score": 4.3,
    "review": "深度卸载扫描残留口碑不错，免费版够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Sophos Home",
@@ -5232,7 +5658,8 @@
    "img": null,
    "score": 4.0,
    "review": "企业级防护技术的家庭杀毒软件，防护清理口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Uninstall Tool",
@@ -5247,7 +5674,8 @@
    "img": null,
    "score": 4.3,
    "review": "快速卸载工具，支持强制卸载，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Windows Defender",
@@ -5262,7 +5690,8 @@
    "img": null,
    "score": 4.3,
    "review": "系统自带防护，日常够用且安静，不用再装第三方杀毒。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Wise Care 365",
@@ -5277,7 +5706,8 @@
    "img": null,
    "score": 4.1,
    "review": "系统清理、优化与隐私保护套装，安全清理够用，注意安装时别勾推广。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "卡巴斯基",
@@ -5292,7 +5722,8 @@
    "img": null,
    "score": 4.4,
    "review": "杀毒能力口碑强劲，就是占用和价格偏高。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "腾讯电脑管家",
@@ -5307,7 +5738,8 @@
    "img": null,
    "score": 3.7,
    "review": "功能全但推广和弹窗偏多，轻量党不太喜欢。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "趋势科技Trend Micro",
@@ -5322,7 +5754,8 @@
    "img": null,
    "score": 4.1,
    "review": "日本杀毒与云安全厂商产品，安全清理够用，注意安装时别勾推广。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "AIMP",
@@ -5337,7 +5770,9 @@
    "img": null,
    "score": 4.3,
    "review": "免费的Windows音频播放器，支持歌单与音效插件，同类里口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "5.30.2563"
   },
   {
    "n": "Adobe Lightroom",
@@ -5352,7 +5787,8 @@
    "img": null,
    "score": 4.5,
    "review": "摄影后期修图标杆，预设生态丰富。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Amazon Music",
@@ -5367,7 +5803,8 @@
    "img": null,
    "score": 3.9,
    "review": "亚马逊音乐流媒体服务，有桌面版与网页版，影音体验中规中矩，资源看个人喜好。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Apple Music",
@@ -5382,7 +5819,8 @@
    "img": null,
    "score": 4.1,
    "review": "苹果音乐流媒体服务，有Windows版与网页版，影音体验中规中矩，资源看个人喜好。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "CapCut",
@@ -5397,7 +5835,8 @@
    "img": null,
    "score": 4.3,
    "review": "剪映国际版视频剪辑工具，有桌面版与网页版，做视频够用，上手看熟练度。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Capture One",
@@ -5412,7 +5851,8 @@
    "img": null,
    "score": 4.1,
    "review": "专业摄影RAW处理与联机拍摄软件，有Windows版，设计作图口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Deezer",
@@ -5427,7 +5867,9 @@
    "img": null,
    "score": 3.9,
    "review": "国际流媒体音乐平台，有桌面版与网页版，影音体验中规中矩，资源看个人喜好。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "8.0.10"
   },
   {
    "n": "Disney+",
@@ -5442,7 +5884,8 @@
    "img": null,
    "score": 3.7,
    "review": "迪士尼旗下流媒体影视平台，网页版观看，影音体验中规中矩，资源看个人喜好。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Emby",
@@ -5457,7 +5900,9 @@
    "img": null,
    "score": 4.3,
    "review": "个人媒体库管理与播放平台，有Windows版，日常看听够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "4.10.3.0.7"
   },
   {
    "n": "Filmora",
@@ -5472,7 +5917,8 @@
    "img": null,
    "score": 4.4,
    "review": "万兴旗下海外版视频剪辑软件，有Windows版，做视频够用，上手看熟练度。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "HandBrake",
@@ -5487,7 +5933,9 @@
    "img": null,
    "score": 4.6,
    "review": "开源视频转码压制口碑好，参数丰富。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "1.12.0"
   },
   {
    "n": "Jellyfin",
@@ -5502,7 +5950,9 @@
    "img": null,
    "score": 4.1,
    "review": "开源自建媒体服务器，支持Windows官网下载，日常看听够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "1.12.0"
   },
   {
    "n": "KKBOX",
@@ -5517,7 +5967,8 @@
    "img": null,
    "score": 4.1,
    "review": "华语曲库丰富的流媒体音乐平台，有桌面版，影音体验中规中矩，资源看个人喜好。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "KMPlayer",
@@ -5532,7 +5983,8 @@
    "img": null,
    "score": 3.9,
    "review": "曾经的播放器王者，广告加入后口碑下滑。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Kdenlive",
@@ -5547,7 +5999,9 @@
    "img": null,
    "score": 4.3,
    "review": "开源非线性视频剪辑软件，支持Windows，同类工具里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "26.12.0"
   },
   {
    "n": "Kodi",
@@ -5562,7 +6016,9 @@
    "img": null,
    "score": 4.1,
    "review": "开源家庭影院媒体中心，支持Windows官网下载，影音体验中规中矩，资源看个人喜好。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "21.2"
   },
   {
    "n": "MPC-HC",
@@ -5577,7 +6033,9 @@
    "img": null,
    "score": 4.5,
    "review": "开源轻量Windows视频播放器，官方项目页下载，影音体验中规中矩，资源看个人喜好。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "2.8.7"
   },
   {
    "n": "MusicBee",
@@ -5592,7 +6050,8 @@
    "img": null,
    "score": 3.8,
    "review": "Windows本地音乐库管理与播放软件，整理歌单方便，影音体验中规中矩，资源看个人喜好。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Netflix",
@@ -5607,7 +6066,8 @@
    "img": null,
    "score": 3.8,
    "review": "全球流媒体影视平台，有Windows应用与网页版，影音体验中规中矩，资源看个人喜好。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "OpenShot",
@@ -5622,7 +6082,9 @@
    "img": null,
    "score": 4.5,
    "review": "免费开源易上手视频剪辑软件，支持Windows，做视频够用，上手看熟练度。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "4.3.0"
   },
   {
    "n": "PPTV聚力",
@@ -5637,7 +6099,8 @@
    "img": null,
    "score": 3.5,
    "review": "老牌视频平台，体育资源是亮点。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Plex",
@@ -5652,7 +6115,9 @@
    "img": null,
    "score": 4.1,
    "review": "个人媒体库整理与串流播放平台，有桌面客户端，同类里口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "1.108.1.307"
   },
   {
    "n": "Prime Video",
@@ -5667,7 +6132,8 @@
    "img": null,
    "score": 3.8,
    "review": "亚马逊流媒体影视平台，有Windows应用与网页版，影音体验中规中矩，资源看个人喜好。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Qobuz",
@@ -5682,7 +6148,8 @@
    "img": null,
    "score": 4.1,
    "review": "主打高解析无损下载与流媒体的音乐平台，同类里口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "SMPlayer",
@@ -5697,7 +6164,9 @@
    "img": null,
    "score": 4.5,
    "review": "免费开源视频播放器，支持Windows官网下载，影音体验中规中矩，资源看个人喜好。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "26.8.29"
   },
   {
    "n": "Shotcut",
@@ -5712,7 +6181,9 @@
    "img": null,
    "score": 4.2,
    "review": "免费开源视频剪辑软件，支持Windows官网下载，做视频够用，上手看熟练度。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "26.11.15"
   },
   {
    "n": "Spotify",
@@ -5727,7 +6198,8 @@
    "img": null,
    "score": 3.8,
    "review": "全球流媒体音乐平台，有Windows客户端与网页版，同类里口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "TIDAL",
@@ -5742,7 +6214,8 @@
    "img": null,
    "score": 4.0,
    "review": "主打高音质无损的流媒体音乐平台，有桌面客户端，同类里口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "YouTube Music",
@@ -5757,7 +6230,8 @@
    "img": null,
    "score": 4.0,
    "review": "YouTube官方音乐服务，网页版听歌看MV，日常看听够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "foobar2000",
@@ -5772,7 +6246,9 @@
    "img": null,
    "score": 3.9,
    "review": "轻量高度可定制的Windows本地音乐播放器，影音体验中规中矩，资源看个人喜好。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "2.26.5"
   },
   {
    "n": "mpv",
@@ -5787,7 +6263,8 @@
    "img": null,
    "score": 4.0,
    "review": "开源跨平台命令行视频播放器，官网下载，日常看听够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "乐视视频",
@@ -5802,7 +6279,8 @@
    "img": null,
    "score": 3.4,
    "review": "曾经的视频平台，如今资源和体验都弱。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "会声会影",
@@ -5817,7 +6295,8 @@
    "img": null,
    "score": 4.3,
    "review": "Corel旗下视频剪辑软件，有Windows版，同类工具里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "千千音乐",
@@ -5832,7 +6311,8 @@
    "img": null,
    "score": 4.1,
    "review": "原百度音乐升级而来，有Windows客户端的正版音乐平台，日常看听够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "咪咕视频",
@@ -5847,7 +6327,9 @@
    "img": null,
    "score": 3.9,
    "review": "移动旗下视频，体育直播是强项。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "4.16.0.510"
   },
   {
    "n": "咪咕音乐",
@@ -5862,7 +6344,8 @@
    "img": null,
    "score": 3.8,
    "review": "中国移动旗下音乐平台，网页版与客户端听歌看MV，同类里口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "央视频",
@@ -5877,7 +6360,8 @@
    "img": null,
    "score": 4.1,
    "review": "央视官方平台，直播和正能量内容全。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "好看视频",
@@ -5892,7 +6376,8 @@
    "img": null,
    "score": 3.7,
    "review": "百度旗下短视频与资讯视频平台，网页版可看，口碑中规中矩。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "必剪",
@@ -5907,7 +6392,9 @@
    "img": null,
    "score": 4.2,
    "review": "B站出品剪辑工具，投稿联动方便。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "3.11.25"
   },
   {
    "n": "懒人听书",
@@ -5922,7 +6409,8 @@
    "img": null,
    "score": 3.9,
    "review": "有声小说与听书平台，官网可下载客户端，影音体验中规中矩，资源看个人喜好。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "汽水音乐",
@@ -5937,7 +6425,9 @@
    "img": null,
    "score": 4.2,
    "review": "抖音系音乐，推荐和免费听口碑不错。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "4.0.0"
   },
   {
    "n": "洛雪音乐助手",
@@ -5952,7 +6442,9 @@
    "img": null,
    "score": 4.4,
    "review": "开源音乐查找播放工具，口碑不错注意来源。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "2.12.7"
   },
   {
    "n": "西瓜视频",
@@ -5967,7 +6459,9 @@
    "img": null,
    "score": 4.0,
    "review": "中长视频平台，三农和知识内容有特色。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "1.1.1"
   },
   {
    "n": "酷我音乐",
@@ -5982,7 +6476,8 @@
    "img": null,
    "score": 3.8,
    "review": "老牌音乐平台，存在感不如前两家，功能够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "风行视频",
@@ -5997,7 +6492,9 @@
    "img": null,
    "score": 3.5,
    "review": "老牌视频平台，存在感很低了。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "3.0.6.98"
   },
   {
    "n": "航天信息",
@@ -6012,7 +6509,8 @@
    "img": null,
    "score": 3.8,
    "review": "税控与发票服务商官网，企业用户口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "ACDSee",
@@ -6027,7 +6525,8 @@
    "img": null,
    "score": 4.2,
    "review": "专业图片管理与编辑软件，功能扎实，适合对应场景。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Ashampoo ZIP Pro",
@@ -6042,7 +6541,8 @@
    "img": null,
    "score": 4.0,
    "review": "功能丰富的压缩解压软件，文件处理效率工具，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Directory Opus",
@@ -6057,7 +6557,9 @@
    "img": null,
    "score": 4.3,
    "review": "专业文件管理器，可高度定制，日常办公很顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "13.26"
   },
   {
    "n": "FastStone Image Viewer",
@@ -6072,7 +6574,8 @@
    "img": null,
    "score": 4.2,
    "review": "图片浏览、编辑与管理工具，设计作图口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Fences",
@@ -6087,7 +6590,8 @@
    "img": null,
    "score": 4.4,
    "review": "桌面图标分区整理工具，小工具解决大问题。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Honeyview",
@@ -6102,7 +6606,8 @@
    "img": null,
    "score": 4.1,
    "review": "Bandisoft出品的快速看图软件，设计作图口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "ImageGlass",
@@ -6117,7 +6622,9 @@
    "img": null,
    "score": 4.5,
    "review": "开源轻量看图软件，设计作图口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "10.1.0.1221"
   },
   {
    "n": "IrfanView",
@@ -6132,7 +6639,8 @@
    "img": null,
    "score": 4.4,
    "review": "经典轻量看图与图片处理工具（官网下载），功能扎实，适合对应场景。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Listary",
@@ -6147,7 +6655,8 @@
    "img": null,
    "score": 4.6,
    "review": "双击 Ctrl 快速找文件启动程序，效率党口碑款。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "MPC-BE",
@@ -6162,7 +6671,8 @@
    "img": null,
    "score": 3.9,
    "review": "MPC-HC分支的开源视频播放器，日常看听够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Quicker",
@@ -6177,7 +6687,8 @@
    "img": null,
    "score": 4.6,
    "review": "动作面板自动化神器，效率玩家口碑极好，上手稍难。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Rainmeter",
@@ -6192,7 +6703,9 @@
    "img": null,
    "score": 4.4,
    "review": "桌面美化皮肤神器，折腾党最爱。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "5.0.3"
   },
   {
    "n": "StartAllBack",
@@ -6207,7 +6720,8 @@
    "img": null,
    "score": 4.2,
    "review": "恢复Windows经典开始菜单与任务栏，装机维护实用工具，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Total Commander",
@@ -6222,7 +6736,8 @@
    "img": null,
    "score": 4.3,
    "review": "双窗口文件管理器，功能强大，日常办公很顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "TranslucentTB",
@@ -6237,7 +6752,8 @@
    "img": null,
    "score": 4.0,
    "review": "任务栏透明美化工具，小工具解决大问题。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "WinZip",
@@ -6252,7 +6768,8 @@
    "img": null,
    "score": 3.8,
    "review": "老牌压缩软件，收费且功能被免费替代。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Wox",
@@ -6267,7 +6784,9 @@
    "img": null,
    "score": 4.4,
    "review": "开源快速启动器，支持插件，小工具解决大问题。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "2.5.4"
   },
   {
    "n": "XYplorer",
@@ -6282,7 +6801,8 @@
    "img": null,
    "score": 4.2,
    "review": "标签式文件管理器，支持脚本，日常办公很顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "XnView MP",
@@ -6297,7 +6817,8 @@
    "img": null,
    "score": 4.4,
    "review": "强大的图片浏览与批量转换工具，功能扎实，适合对应场景。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "uTools",
@@ -6312,7 +6833,9 @@
    "img": null,
    "score": 4.6,
    "review": "插件化效率工具箱，国产口碑很好的启动器。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "8.1.1"
   },
   {
    "n": "Arc浏览器",
@@ -6327,7 +6850,8 @@
    "img": null,
    "score": 4.3,
    "review": "以侧边栏和空间管理为特色的现代浏览器，日常上网打字够用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Brave浏览器",
@@ -6342,7 +6866,8 @@
    "img": null,
    "score": 3.9,
    "review": "注重隐私的浏览器，默认拦截广告与追踪器，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Catsxp浏览器",
@@ -6357,7 +6882,8 @@
    "img": null,
    "score": 4.1,
    "review": "基于Chromium的国产浏览器，功能丰富，日常上网打字够用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Chromium",
@@ -6372,7 +6898,8 @@
    "img": null,
    "score": 4.3,
    "review": "Chrome的开源基础浏览器项目，体验中规中矩。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Floorp",
@@ -6387,7 +6914,9 @@
    "img": null,
    "score": 4.0,
    "review": "基于Firefox的可定制浏览器，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "12.21.6"
   },
   {
    "n": "LibreWolf",
@@ -6402,7 +6931,9 @@
    "img": null,
    "score": 4.0,
    "review": "注重隐私与安全的Firefox分支浏览器，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "162.0.1"
   },
   {
    "n": "Opera浏览器",
@@ -6417,7 +6948,8 @@
    "img": null,
    "score": 4.1,
    "review": "老牌浏览器，内置广告拦截、VPN与侧边栏工具，体验中规中矩。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Pale Moon",
@@ -6432,7 +6964,8 @@
    "img": null,
    "score": 4.2,
    "review": "轻量独立的Firefox系浏览器，日常上网打字够用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "QQ五笔输入法",
@@ -6447,7 +6980,9 @@
    "img": null,
    "score": 3.7,
    "review": "腾讯五笔输入法，功能够用更新慢。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "2.4.629.400"
   },
   {
    "n": "QQ拼音输入法",
@@ -6462,7 +6997,9 @@
    "img": null,
    "score": 3.7,
    "review": "腾讯拼音输入法，更新慢存在感低。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "6.7.6800.400"
   },
   {
    "n": "SeaMonkey",
@@ -6477,7 +7014,9 @@
    "img": null,
    "score": 4.1,
    "review": "集浏览器、邮件等一体的互联网套件，日常上网打字够用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "2.53.25"
   },
   {
    "n": "Slimjet浏览器",
@@ -6492,7 +7031,8 @@
    "img": null,
    "score": 3.9,
    "review": "快速轻量的Chromium浏览器，日常上网打字够用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Tor Browser",
@@ -6507,7 +7047,9 @@
    "img": null,
    "score": 3.9,
    "review": "通过Tor网络匿名浏览的隐私浏览器，日常上网打字够用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "16.0.4"
   },
   {
    "n": "Vivaldi浏览器",
@@ -6522,7 +7064,8 @@
    "img": null,
    "score": 4.3,
    "review": "高度可定制的浏览器，标签与侧边栏功能丰富，日常上网打字够用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Waterfox",
@@ -6537,7 +7080,9 @@
    "img": null,
    "score": 3.8,
    "review": "基于Firefox的隐私友好浏览器，体验中规中矩。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "6.7.11"
   },
   {
    "n": "Yandex Browser",
@@ -6552,7 +7097,8 @@
    "img": null,
    "score": 4.1,
    "review": "Yandex推出的浏览器，内置翻译与安全功能，日常上网打字够用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Zen Browser",
@@ -6567,7 +7113,9 @@
    "img": null,
    "score": 4.0,
    "review": "注重简洁与隐私的Firefox分支浏览器，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "1.28"
   },
   {
    "n": "世界之窗浏览器",
@@ -6582,7 +7130,9 @@
    "img": null,
    "score": 4.3,
    "review": "轻量国产浏览器，启动快占用低，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "7.0.0.108"
   },
   {
    "n": "傲游浏览器",
@@ -6597,7 +7147,9 @@
    "img": null,
    "score": 3.9,
    "review": "国产双核浏览器，支持多标签与资源嗅探，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "7.5.3.5200"
   },
   {
    "n": "华宇拼音输入法",
@@ -6612,7 +7164,8 @@
    "img": null,
    "score": 3.8,
    "review": "国产拼音输入法，支持双拼，日常上网打字够用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "小狼毫输入法",
@@ -6627,7 +7180,9 @@
    "img": null,
    "score": 4.5,
    "review": "开源输入法 Rime 的 Windows 版，可定制性极强，配置有门槛。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "0.18.0.0"
   },
   {
    "n": "拼音加加",
@@ -6642,7 +7197,8 @@
    "img": null,
    "score": 3.9,
    "review": "国产拼音输入法，支持模糊音与双拼，日常上网打字够用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "搜狗五笔输入法",
@@ -6657,7 +7213,8 @@
    "img": null,
    "score": 3.8,
    "review": "五笔输入够用，推广内容偏多。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "星愿浏览器",
@@ -6672,7 +7229,8 @@
    "img": null,
    "score": 4.1,
    "review": "国产浏览器，支持双核与多标签管理，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "极点五笔",
@@ -6687,7 +7245,8 @@
    "img": null,
    "score": 4.2,
    "review": "经典免费五笔，老五笔用户口碑好。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "王码五笔",
@@ -6702,7 +7261,8 @@
    "img": null,
    "score": 4.2,
    "review": "王码公司出品的五笔输入法，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "百分浏览器",
@@ -6717,7 +7277,9 @@
    "img": null,
    "score": 4.1,
    "review": "基于Chromium的国产浏览器，支持鼠标手势，日常上网打字够用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "5.3.1184.76"
   },
   {
    "n": "紫光拼音输入法",
@@ -6732,7 +7294,8 @@
    "img": null,
    "score": 4.1,
    "review": "老牌国产拼音输入法，日常上网打字够用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "AK加速器",
@@ -6747,7 +7310,8 @@
    "img": null,
    "score": 3.9,
    "review": "游戏加速器，支持Steam与多款网游加速，同类工具里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "AMD Software",
@@ -6762,7 +7326,8 @@
    "img": null,
    "score": 4.2,
    "review": "AMD 显卡驱动控制中心，功能越来越全。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "AntiMicroX",
@@ -6777,7 +7342,9 @@
    "img": null,
    "score": 4.0,
    "review": "开源手柄映射工具，支持多配置文件切换，功能对口就很香。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "3.6.2"
   },
   {
    "n": "Bandicam",
@@ -6792,7 +7359,8 @@
    "img": null,
    "score": 4.5,
    "review": "游戏录屏工具，高画质低占用录制游戏画面，同类工具里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Cemu",
@@ -6807,7 +7375,9 @@
    "img": null,
    "score": 4.1,
    "review": "Wii U模拟器，高清运行塞尔达等经典作品，功能对口就很香。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "2.6"
   },
   {
    "n": "Cheat Engine",
@@ -6822,7 +7392,8 @@
    "img": null,
    "score": 4.3,
    "review": "单机修改器标杆，玩家和开发者都懂。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "DS4Windows",
@@ -6837,7 +7408,8 @@
    "img": null,
    "score": 4.2,
    "review": "将PS手柄映射为Xbox手柄的开源工具，游戏玩家实用工具，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "DSX",
@@ -6852,7 +7424,8 @@
    "img": null,
    "score": 4.2,
    "review": "DualSense手柄增强工具，支持自适应扳机配置，同类工具里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Dolphin模拟器",
@@ -6867,7 +7440,9 @@
    "img": null,
    "score": 4.7,
    "review": "NGC/Wii 模拟器口碑极好，高清运行经典游戏。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "64.7"
   },
   {
    "n": "DuckStation",
@@ -6882,7 +7457,8 @@
    "img": null,
    "score": 4.5,
    "review": "开源PS1模拟器，精准还原初代PlayStation游戏，功能对口就很香。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "ExitLag",
@@ -6897,7 +7473,8 @@
    "img": null,
    "score": 4.1,
    "review": "海外游戏加速工具，多线路优化降低延迟，游戏玩家实用工具，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Fraps",
@@ -6912,7 +7489,8 @@
    "img": null,
    "score": 4.0,
    "review": "老牌帧率显示录制，更新停滞但经典。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "GearUP加速器",
@@ -6927,7 +7505,9 @@
    "img": null,
    "score": 4.3,
    "review": "游戏网络优化工具，智能选路降低延迟，游戏玩家实用工具，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "2.59.0"
   },
   {
    "n": "Intel Graphics Software",
@@ -6942,7 +7522,8 @@
    "img": null,
    "score": 3.7,
    "review": "英特尔显卡驱动与图形设置软件，硬件玩家实用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "JoyToKey",
@@ -6957,7 +7538,8 @@
    "img": null,
    "score": 4.3,
    "review": "将手柄按键映射为键盘鼠标的经典工具，功能对口就很香。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Mod Organizer 2",
@@ -6972,7 +7554,9 @@
    "img": null,
    "score": 4.1,
    "review": "老滚与辐射系列Mod管理器，虚拟文件系统管理模组，同类工具里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "2.5.2"
   },
   {
    "n": "NVIDIA App",
@@ -6987,7 +7571,9 @@
    "img": null,
    "score": 4.2,
    "review": "英伟达驱动和优化一体，替代 GeForce Experience。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "11.0.9.603"
   },
   {
    "n": "PCSX2",
@@ -7002,7 +7588,9 @@
    "img": null,
    "score": 4.6,
    "review": "PS2 模拟器标杆，兼容性持续进步。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "2.8.2"
   },
   {
    "n": "PPSSPP",
@@ -7017,7 +7605,8 @@
    "img": null,
    "score": 4.7,
    "review": "PSP 模拟器口碑封神，流畅度极高。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "RPCS3",
@@ -7032,7 +7621,9 @@
    "img": null,
    "score": 4.5,
    "review": "PS3 模拟器进步神速，吃 CPU 配置。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "0.0.44"
   },
   {
    "n": "RetroArch",
@@ -7047,7 +7638,9 @@
    "img": null,
    "score": 4.5,
    "review": "复古模拟器前端全能手，配置有门槛。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "1.21.0"
   },
   {
    "n": "SteamTools",
@@ -7062,7 +7655,8 @@
    "img": null,
    "score": 3.8,
    "review": "Steam 增强工具，功能争议和安全性要注意。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Streamlabs Desktop",
@@ -7077,7 +7671,9 @@
    "img": null,
    "score": 3.9,
    "review": "直播推流软件，集成弹幕、打赏与场景管理，直播短视频场景够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "1.22.6"
   },
   {
    "n": "Vortex",
@@ -7092,7 +7688,9 @@
    "img": null,
    "score": 4.2,
    "review": "Nexus Mods官方Mod管理器，管理多款游戏模组，游戏玩家实用工具，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "2.12.0"
   },
   {
    "n": "Watt Toolkit",
@@ -7107,7 +7705,9 @@
    "img": null,
    "score": 4.3,
    "review": "开源Steam工具箱，含加速、库存与成就管理，功能对口就很香。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "3.4.0"
   },
   {
    "n": "WeMod",
@@ -7122,7 +7722,9 @@
    "img": null,
    "score": 4.3,
    "review": "单机游戏修改器平台，上手简单。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "8.1.2"
   },
   {
    "n": "XSplit Broadcaster",
@@ -7137,7 +7739,8 @@
    "img": null,
    "score": 4.2,
    "review": "专业直播推流软件，场景切换与多平台推流，直播短视频场景够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Xpadder",
@@ -7152,7 +7755,8 @@
    "img": null,
    "score": 4.3,
    "review": "手柄映射工具，为不支持手柄的游戏配置按键，游戏玩家实用工具，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "biubiu加速器",
@@ -7167,7 +7771,8 @@
    "img": null,
    "score": 4.5,
    "review": "手游与端游加速器，主打免费时长与低延迟，游戏玩家实用工具，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "reWASD",
@@ -7182,7 +7787,8 @@
    "img": null,
    "score": 4.2,
    "review": "手柄按键映射工具，支持宏与多设备配置，同类工具里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "斗鱼直播伴侣",
@@ -7197,7 +7803,9 @@
    "img": null,
    "score": 4.0,
    "review": "斗鱼官方开播工具，中规中矩。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "1.1.1.4"
   },
   {
    "n": "斧牛加速器",
@@ -7212,7 +7820,8 @@
    "img": null,
    "score": 4.1,
    "review": "游戏加速器，支持国内外多款网游加速，游戏玩家实用工具，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "游戏加加",
@@ -7227,7 +7836,8 @@
    "img": null,
    "score": 4.2,
    "review": "游戏帧率硬件监控，国产口碑不错。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "灵缇加速器",
@@ -7242,7 +7852,8 @@
    "img": null,
    "score": 3.8,
    "review": "游戏加速器，支持主机与PC游戏网络优化，功能对口就很香。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "迅游加速器",
@@ -7257,7 +7868,8 @@
    "img": null,
    "score": 3.9,
    "review": "老牌加速器，效果还行，推广偏多。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "迅雷加速器",
@@ -7272,7 +7884,8 @@
    "img": null,
    "score": 4.1,
    "review": "迅雷出品游戏加速器，支持端游与主机加速，功能对口就很香。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "37游戏",
@@ -7287,7 +7900,8 @@
    "img": null,
    "score": 3.2,
    "review": "页游平台，氪金页游口碑争议大。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "4399游戏盒",
@@ -7302,7 +7916,8 @@
    "img": null,
    "score": 3.4,
    "review": "页游和小游戏盒子，广告推广多。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "5E对战平台",
@@ -7317,7 +7932,8 @@
    "img": null,
    "score": 4.1,
    "review": "国内CS2竞技对战平台，提供天梯匹配与赛事服务，玩对应游戏基本绕不开。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "9377游戏",
@@ -7332,7 +7948,8 @@
    "img": null,
    "score": 3.2,
    "review": "页游运营平台，推广风格老派。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Amazon Games",
@@ -7347,7 +7964,8 @@
    "img": null,
    "score": 4.4,
    "review": "亚马逊游戏应用，可领取Prime Gaming免费游戏，平台体验中规中矩。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "B5对战平台",
@@ -7362,7 +7980,8 @@
    "img": null,
    "score": 3.8,
    "review": "CS2对战平台，提供组队匹配与天梯排位，平台体验中规中矩。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "BlueStacks蓝叠模拟器",
@@ -7377,7 +7996,8 @@
    "img": null,
    "score": 4.1,
    "review": "海外老牌模拟器，兼容性不错。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Boosteroid",
@@ -7392,7 +8012,8 @@
    "img": null,
    "score": 3.9,
    "review": "海外云游戏平台，浏览器中串流游玩3A大作，游戏玩家装机常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "FACEIT",
@@ -7407,7 +8028,8 @@
    "img": null,
    "score": 4.0,
    "review": "全球知名电竞对战平台，以CS2天梯联赛闻名，玩对应游戏基本绕不开。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Gameloop",
@@ -7422,7 +8044,8 @@
    "img": null,
    "score": 3.8,
    "review": "腾讯海外手游模拟器，专为吃鸡类手游优化键位，游戏玩家装机常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Garena",
@@ -7437,7 +8060,8 @@
    "img": null,
    "score": 4.2,
    "review": "东南亚游戏平台，运营英雄联盟等热门网游，平台体验中规中矩。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "GeForce NOW",
@@ -7452,7 +8076,8 @@
    "img": null,
    "score": 4.0,
    "review": "英伟达云游戏服务，串流畅玩自有游戏库大作，游戏玩家装机常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "HoYoPlay",
@@ -7467,7 +8092,8 @@
    "img": null,
    "score": 4.2,
    "review": "米哈游官方启动器，统一管理原神、星穹铁道等游戏，平台体验中规中矩。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Humble Bundle",
@@ -7482,7 +8108,8 @@
    "img": null,
    "score": 3.9,
    "review": "游戏慈善包与商店平台，常有高性价比游戏合集，游戏玩家装机常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Kakao Games",
@@ -7497,7 +8124,8 @@
    "img": null,
    "score": 4.2,
    "review": "韩国Kakao旗下游戏平台，运营多款端游与手游，游戏玩家装机常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "MSI App Player",
@@ -7512,7 +8140,8 @@
    "img": null,
    "score": 4.2,
    "review": "微星与蓝叠合作的模拟器，为微星设备优化手游体验，游戏玩家装机常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "MuMu模拟器",
@@ -7533,7 +8162,9 @@
     "https://mumu.163.com/img/seo/main.png",
     "https://mumu.163.com/res/cms/res/md1.BXndoCLM.jpg",
     "https://mumu.163.com/img/seo/logo.png"
-   ]
+   ],
+   "upd": "pinned",
+   "ver": "3.1.13.0"
   },
   {
    "n": "PlayStation Remote Play",
@@ -7548,7 +8179,8 @@
    "img": null,
    "score": 4.3,
    "review": "索尼官方串流应用，在电脑上远程游玩PS主机游戏，游戏玩家装机常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "QQ游戏大厅",
@@ -7563,7 +8195,8 @@
    "img": null,
    "score": 3.6,
    "review": "腾讯经典棋牌休闲游戏大厅，含斗地主、麻将等玩法，口碑一般，装之前多比较同类。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Riot Client",
@@ -7578,7 +8211,8 @@
    "img": null,
    "score": 4.2,
    "review": "拳头游戏官方启动器，统一管理英雄联盟与无畏契约等游戏，玩对应游戏基本绕不开。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Rockstar Games Launcher",
@@ -7593,7 +8227,8 @@
    "img": null,
    "score": 3.9,
    "review": "R星官方启动器，用于购买、下载和启动GTA等游戏，玩对应游戏基本绕不开。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Shadow PC",
@@ -7608,7 +8243,8 @@
    "img": null,
    "score": 3.8,
    "review": "云电脑服务，租用高性能云端主机玩游戏与办公，平台体验中规中矩。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Wargaming Game Center",
@@ -7623,7 +8259,8 @@
    "img": null,
    "score": 4.1,
    "review": "战游网官方启动器，管理坦克世界与战舰世界，玩对应游戏基本绕不开。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Xbox App",
@@ -7638,7 +8275,8 @@
    "img": null,
    "score": 4.2,
    "review": "微软Xbox电脑应用，可游玩PC Game Pass游戏库，游戏玩家装机常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "ZOOM Platform",
@@ -7653,7 +8291,8 @@
    "img": null,
    "score": 4.1,
    "review": "无DRM数字游戏商店，主打经典与独立游戏，平台体验中规中矩。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "itch.io",
@@ -7668,7 +8307,8 @@
    "img": null,
    "score": 4.3,
    "review": "独立游戏分发平台，海量独立开发者作品在此发布，游戏玩家装机常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "华为移动应用引擎",
@@ -7683,7 +8323,8 @@
    "img": null,
    "score": 4.2,
    "review": "华为官方应用引擎，在Windows上运行安卓应用与游戏，游戏玩家装机常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "夜神模拟器",
@@ -7698,7 +8339,8 @@
    "img": null,
    "score": 4.0,
    "review": "老牌安卓模拟器，广告偏多。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "完美世界竞技平台",
@@ -7713,7 +8355,9 @@
    "img": null,
    "score": 4.3,
    "review": "完美世界旗下CS2竞技对战平台，含天梯与反作弊系统，平台体验中规中矩。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "1.0.26111211"
   },
   {
    "n": "小黑盒",
@@ -7728,7 +8372,8 @@
    "img": null,
    "score": 4.4,
    "review": "游戏社区和加速口碑好，查战绩看资讯方便。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "方块游戏平台",
@@ -7743,7 +8388,8 @@
    "img": null,
    "score": 3.9,
    "review": "国内正版游戏平台，主打独立与国产单机游戏，平台体验中规中矩。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "格来云游戏",
@@ -7758,7 +8404,8 @@
    "img": null,
    "score": 4.1,
    "review": "云游戏平台，在浏览器与客户端中即点即玩主机大作，平台体验中规中矩。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "浩方对战平台",
@@ -7773,7 +8420,8 @@
    "img": null,
    "score": 4.0,
    "review": "老牌局域网对战平台，支持魔兽、红警等经典游戏联机，玩对应游戏基本绕不开。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "游侠对战平台",
@@ -7788,7 +8436,9 @@
    "img": null,
    "score": 4.3,
    "review": "游侠网旗下联机平台，支持多款单机游戏局域网联机，游戏玩家装机常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "7.25"
   },
   {
    "n": "网易游戏",
@@ -7803,7 +8453,8 @@
    "img": null,
    "score": 4.2,
    "review": "网易游戏官方门户，汇集旗下端游与手游资讯下载，游戏玩家装机常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "联众世界",
@@ -7818,7 +8469,9 @@
    "img": null,
    "score": 3.5,
    "review": "经典棋牌休闲游戏平台，运营多年的人气大厅，口碑一般，装之前多比较同类。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "2.8.11.12"
   },
   {
    "n": "腾讯先锋",
@@ -7833,7 +8486,8 @@
    "img": null,
    "score": 4.2,
    "review": "腾讯云游戏平台，无需下载即可畅玩端游大作，游戏玩家装机常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "腾讯手游助手",
@@ -7848,7 +8502,8 @@
    "img": null,
    "score": 4.0,
    "review": "腾讯官方安卓模拟器，大屏畅玩和平精英等手游，游戏玩家装机常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "边锋游戏",
@@ -7863,7 +8518,8 @@
    "img": null,
    "score": 3.6,
    "review": "老牌棋牌游戏平台，含斗地主、麻将等地方玩法，口碑一般，装之前多比较同类。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "达龙云电脑",
@@ -7878,7 +8534,8 @@
    "img": null,
    "score": 4.1,
    "review": "云电脑服务平台，低配电脑也能云端畅玩大型游戏，玩对应游戏基本绕不开。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "逍遥模拟器",
@@ -7893,7 +8550,8 @@
    "img": null,
    "score": 4.0,
    "review": "安卓模拟器中规中矩，多开够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "雷电模拟器",
@@ -7908,7 +8566,8 @@
    "img": null,
    "score": 4.3,
    "review": "安卓模拟器口碑靠前，多开和键位映射稳。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Apex英雄",
@@ -7929,7 +8588,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/f591a8185a61079f0d43ef2a59002f00ef496ffd/ss_f591a8185a61079f0d43ef2a59002f00ef496ffd.1920x1080.jpg?t=1794958367",
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/756eb71fa6a7f567f132d26c8bfea5c2ff0dee0d/ss_756eb71fa6a7f567f132d26c8bfea5c2ff0dee0d.1920x1080.jpg?t=1794958367",
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/990eed82d89b5c403168804b6b891cb7acc93426/ss_990eed82d89b5c403168804b6b891cb7acc93426.1920x1080.jpg?t=1794958367"
-   ]
+   ],
+   "upd": "auto"
   },
   {
    "n": "CS2",
@@ -7950,7 +8610,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/ss_13bb35638c0267759276f511ee97064773b37a51.1920x1080.jpg?t=1793054556",
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/ss_0f8cf82d019c614760fd20801f2bb4001da7ea77.1920x1080.jpg?t=1793054556",
     "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730/6328493f4cc4a8fb83e1149be1cac5a7823fe588/capsule_616x353.jpg?t=1793054556"
-   ]
+   ],
+   "upd": "page"
   },
   {
    "n": "Dota 2",
@@ -7970,7 +8631,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/ss_7ab506679d42bfc0c0e40639887176494e0466d9.1920x1080.jpg?t=1796860592",
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/ss_c9118375a2400278590f29a3537769c986ef6e39.1920x1080.jpg?t=1796860592",
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/ss_f9ebafedaf2d5cfb80ef1f74baa18eb08cad6494.1920x1080.jpg?t=1796860592"
-   ]
+   ],
+   "upd": "page"
   },
   {
    "n": "EA Sports FC 25",
@@ -7985,7 +8647,8 @@
    "img": null,
    "score": 4.2,
    "review": "EA足球游戏，终极球队与真实联赛授权，玩家口碑中上，值得一试。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "F1 25",
@@ -8000,7 +8663,8 @@
    "img": null,
    "score": 4.1,
    "review": "EA官方F1赛车游戏，真实赛季与车队生涯，玩家口碑中上，值得一试。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "GTA V",
@@ -8020,7 +8684,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/8340fd391012e12be7e4c02e65801a2648a6b60e/ss_8340fd391012e12be7e4c02e65801a2648a6b60e.1920x1080.jpg?t=1781187782",
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/f2e70b5823510daa062293ff0b03821e1dee2d37/ss_f2e70b5823510daa062293ff0b03821e1dee2d37.1920x1080.jpg?t=1781187782",
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/6959cc5d64cce82cb68a27457cfa46fb4d50f897/ss_6959cc5d64cce82cb68a27457cfa46fb4d50f897.1920x1080.jpg?t=1781187782"
-   ]
+   ],
+   "upd": "page"
   },
   {
    "n": "NBA 2K25",
@@ -8035,7 +8700,8 @@
    "img": null,
    "score": 4.4,
    "review": "2K篮球游戏，生涯模式与真实NBA球星，热度和可玩性都在线。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "QQ炫舞",
@@ -8050,7 +8716,8 @@
    "img": null,
    "score": 4.3,
    "review": "腾讯音乐舞蹈网游，节奏按键与装扮社交，玩家口碑中上，值得一试。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "QQ飞车",
@@ -8065,7 +8732,8 @@
    "img": null,
    "score": 4.2,
    "review": "竞速网游国民款，手游端更火。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Roblox",
@@ -8080,7 +8748,8 @@
    "img": null,
    "score": 4.4,
    "review": "用户创作游戏平台，海量玩家自制世界任玩，热度和可玩性都在线。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "三角洲行动",
@@ -8101,7 +8770,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2507950/e15e94c9249e20898e624ee8557419b53a63a984/ss_e15e94c9249e20898e624ee8557419b53a63a984.1920x1080.jpg?t=1797576480",
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2507950/fb65621a33441923d778df398a5f4f67215c5b9b/ss_fb65621a33441923d778df398a5f4f67215c5b9b.1920x1080.jpg?t=1797576480",
     "https://game.gtimg.cn/images/dfm/cp/a20240906main/p4_m18_video.jpg"
-   ]
+   ],
+   "upd": "auto"
   },
   {
    "n": "使命召唤：战区",
@@ -8116,7 +8786,8 @@
    "img": null,
    "score": 4.5,
    "review": "动视免费大逃杀，COD枪械手感与百人战场，同类游戏里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "光环：无限",
@@ -8131,7 +8802,8 @@
    "img": null,
    "score": 4.2,
    "review": "微软科幻射击游戏，士官长开放世界冒险，热度和可玩性都在线。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "冒险岛",
@@ -8146,7 +8818,8 @@
    "img": null,
    "score": 4.0,
    "review": "横版网游经典，可爱画风和职业养成耐玩。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "剑灵",
@@ -8161,7 +8834,8 @@
    "img": null,
    "score": 4.3,
    "review": "韩式武侠动作网游，轻功战斗与副本玩法，玩家口碑中上，值得一试。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "剑网3",
@@ -8176,7 +8850,8 @@
    "img": null,
    "score": 4.4,
    "review": "武侠网游情怀款，社群文化口碑独一份。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "劲舞团",
@@ -8191,7 +8866,8 @@
    "img": null,
    "score": 4.4,
    "review": "经典音乐舞蹈网游，方向键节奏对局，玩家口碑中上，值得一试。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "原神",
@@ -8211,7 +8887,8 @@
     "https://cdn2.unrealengine.com/egs-genshinimpact-cognospherepteltd-g1c-00-1920x1080-42ecb43372c8.jpg",
     "https://cdn2.unrealengine.com/egs-genshinimpact-cognospherepteltd-g1a-00-1920x1080-c4c86642bd9e.jpg",
     "https://cdn2.unrealengine.com/egs-genshinimpact-cognospherepteltd-g1a-03-1920x1080-6ffad4567333.jpg"
-   ]
+   ],
+   "upd": "page"
   },
   {
    "n": "只狼：影逝二度",
@@ -8226,7 +8903,8 @@
    "img": null,
    "score": 4.4,
    "review": "FromSoftware忍者动作游戏，拼刀格挡系统，玩家口碑中上，值得一试。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "命运2",
@@ -8241,7 +8919,8 @@
    "img": null,
    "score": 4.2,
    "review": "Bungie科幻射击网游，守护者刷枪与团本，热度和可玩性都在线。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "地下城与勇士",
@@ -8262,7 +8941,8 @@
     "https://game.gtimg.cn/images/dnf/web202511/main/ver1224cl.png",
     "https://game.gtimg.cn/images/dnf/web202511/main/ver1224dl.png",
     "https://game.gtimg.cn/images/dnf/web202511/main/ver0424eg.png"
-   ]
+   ],
+   "upd": "auto"
   },
   {
    "n": "坦克世界",
@@ -8277,7 +8957,8 @@
    "img": null,
    "score": 4.0,
    "review": "战游网坦克对战网游，百余辆历史战车同场竞技，热度和可玩性都在线。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "堡垒之夜",
@@ -8297,7 +8978,8 @@
     "https://cdn2.unrealengine.com/fn-og-42-10-c1sx-ps-gameplayscreenshot-02-3840x2160-3840x2160-7299b0bff8ef.jpg",
     "https://cdn2.unrealengine.com/fn-og-42-10-c1sx-ps-gameplayscreenshot-03-3840x2160-3840x2160-c76f84fca621.jpg",
     "https://cdn2.unrealengine.com/fn-og-42-10-c1sx-ps-gameplayscreenshot-04-3840x2160-3840x2160-f87645d35f21.jpg"
-   ]
+   ],
+   "upd": "auto"
   },
   {
    "n": "大话西游2经典版",
@@ -8312,7 +8994,8 @@
    "img": null,
    "score": 4.3,
    "review": "网易经典回合制网游，西游题材情怀之作，热度和可玩性都在线。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "天涯明月刀",
@@ -8327,7 +9010,8 @@
    "img": null,
    "score": 4.3,
    "review": "腾讯武侠网游，八荒门派与江湖恩怨，热度和可玩性都在线。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "守望先锋2",
@@ -8347,7 +9031,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/c48aa3d3379473f92df5f2665e1a28144900b1f8/ss_c48aa3d3379473f92df5f2665e1a28144900b1f8.1920x1080.jpg?t=1797461827",
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/6cea8a8817ae0a8dd5198052ffeba742b1a90b8e/ss_6cea8a8817ae0a8dd5198052ffeba742b1a90b8e.1920x1080.jpg?t=1797461827",
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/2830b5babd473e7e76fa522d4c1858386d3acfb1/ss_2830b5babd473e7e76fa522d4c1858386d3acfb1.1920x1080.jpg?t=1797461827"
-   ]
+   ],
+   "upd": "page"
   },
   {
    "n": "少女前线2：追放",
@@ -8362,7 +9047,8 @@
    "img": null,
    "score": 4.4,
    "review": "散爆回合制策略游戏，人形小队战术射击，热度和可玩性都在线。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "尘白禁区",
@@ -8377,7 +9063,8 @@
    "img": null,
    "score": 4.0,
    "review": "西山居射击RPG，少女枪战与基地养成，玩家口碑中上，值得一试。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "崩坏3",
@@ -8392,7 +9079,8 @@
    "img": null,
    "score": 3.9,
    "review": "米哈游动作游戏，女武神高速战斗与剧情演出，玩家口碑中上，值得一试。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "崩坏：星穹铁道",
@@ -8407,7 +9095,8 @@
    "img": null,
    "score": 4.6,
    "review": "回合制二游口碑强，剧情演出质量高。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "巫师3：狂猎",
@@ -8422,7 +9111,8 @@
    "img": null,
    "score": 4.9,
    "review": "剧情 RPG 封神之作，支线质量至今难超越。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "彩虹六号：围攻",
@@ -8437,7 +9127,8 @@
    "img": null,
    "score": 3.9,
    "review": "育碧战术射击游戏，干员技能与破坏场景攻防，同类游戏里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "怪物猎人：世界",
@@ -8452,7 +9143,8 @@
    "img": null,
    "score": 4.2,
    "review": "卡普空狩猎动作游戏，新大陆生态狩猎冒险，热度和可玩性都在线。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "怪物猎人：荒野",
@@ -8467,7 +9159,8 @@
    "img": null,
    "score": 3.9,
    "review": "卡普空狩猎动作新作，动态生态与大地图狩猎，玩家口碑中上，值得一试。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "我的世界",
@@ -8487,7 +9180,8 @@
     "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/PDP-Gallery_OV_2_16x9.jpg?imwidth=1200",
     "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/PDP-Gallery_OV_5_16x9.jpg?imwidth=1200",
     "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/PDP-Gallery_OV_6_16x9.jpg?imwidth=1200"
-   ]
+   ],
+   "upd": "auto"
   },
   {
    "n": "战争雷霆",
@@ -8502,7 +9196,9 @@
    "img": null,
    "score": 4.2,
    "review": "海陆空载具对战网游，拟真载具模型与战场，同类游戏里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "1.0.3.557"
   },
   {
    "n": "战双帕弥什",
@@ -8517,7 +9213,8 @@
    "img": null,
    "score": 3.9,
    "review": "库洛高速动作游戏，构造体三消战斗，热度和可玩性都在线。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "战地2042",
@@ -8532,7 +9229,8 @@
    "img": null,
    "score": 4.2,
    "review": "EA大规模战场射击，128人载具混战，玩家口碑中上，值得一试。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "战舰世界",
@@ -8547,7 +9245,8 @@
    "img": null,
    "score": 4.2,
    "review": "战游网海战网游，巨舰大炮的海上炮击对决，热度和可玩性都在线。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "无畏契约",
@@ -8567,7 +9266,8 @@
     "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/a5cbe25377704841eabc1fda8d9a426b407db9ce-1920x1080.jpg?accountingTag=VAL",
     "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/6af3f53fc2b87b6c387241faa36b4026fd3898ff-1920x1080.png?accountingTag=VAL",
     "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/9167b57d3c081d04e75abe28387d87a27bb83953-3440x1020.jpg?accountingTag=VAL"
-   ]
+   ],
+   "upd": "auto"
   },
   {
    "n": "无限暖暖",
@@ -8582,7 +9282,8 @@
    "img": null,
    "score": 4.0,
    "review": "叠纸开放世界换装冒险，奇迹大陆探索，热度和可玩性都在线。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "明日方舟",
@@ -8597,7 +9298,8 @@
    "img": null,
    "score": 4.4,
    "review": "鹰角塔防策略游戏，罗德岛干员养成与关卡攻防，热度和可玩性都在线。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "星际争霸II",
@@ -8612,7 +9314,8 @@
    "img": null,
    "score": 4.2,
    "review": "暴雪即时战略游戏，人虫神三族经典RTS竞技，玩家口碑中上，值得一试。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "星际战甲Warframe",
@@ -8627,7 +9330,8 @@
    "img": null,
    "score": 4.1,
    "review": "科幻忍者射击网游，高速跑酷与战甲养成，热度和可玩性都在线。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "暗区突围：无限",
@@ -8642,7 +9346,8 @@
    "img": null,
    "score": 3.9,
    "review": "硬核搜打撤射击游戏，拟真枪械与物资撤离，热度和可玩性都在线。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "暗黑破坏神IV",
@@ -8657,7 +9362,8 @@
    "img": null,
    "score": 4.3,
    "review": "暴雪刷宝动作RPG，庇护之地黑暗哥特冒险，玩家口碑中上，值得一试。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "最终幻想XIV",
@@ -8672,7 +9378,8 @@
    "img": null,
    "score": 4.0,
    "review": "Square Enix MMORPG，艾欧泽亚光之战士冒险，同类游戏里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "极限竞速：地平线5",
@@ -8687,7 +9394,8 @@
    "img": null,
    "score": 4.4,
    "review": "微软开放世界赛车游戏，墨西哥嘉年华竞速，玩家口碑中上，值得一试。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "梦幻西游电脑版",
@@ -8702,7 +9410,8 @@
    "img": null,
    "score": 4.2,
    "review": "回合制网游常青树，经济系统口碑独一份。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "永劫无间",
@@ -8717,7 +9426,8 @@
    "img": null,
    "score": 4.2,
    "review": "武侠大逃杀拼刀特色鲜明，新手门槛偏高。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "洛奇英雄传",
@@ -8732,7 +9442,8 @@
    "img": null,
    "score": 4.1,
    "review": "动作MMORPG，物理打击感与团队讨伐，同类游戏里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "炉石传说",
@@ -8747,7 +9458,8 @@
    "img": null,
    "score": 4.3,
    "review": "卡牌游戏代表，构筑和酒馆战棋都耐玩。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "热血传奇",
@@ -8762,7 +9474,8 @@
    "img": null,
    "score": 3.5,
    "review": "传奇类鼻祖，情怀满分，氪金玩法争议也大。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "燕云十六声",
@@ -8777,7 +9490,8 @@
    "img": null,
    "score": 4.4,
    "review": "国产武侠开放世界，探索和氛围口碑上升。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "生化危机4重制版",
@@ -8792,7 +9506,8 @@
    "img": null,
    "score": 4.4,
    "review": "卡普空恐怖动作重制经典，里昂营救总统女儿，同类游戏里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "穿越火线",
@@ -8811,7 +9526,9 @@
     "https://game.gtimg.cn/images/cf/web202410/head-bg1126.jpg?v=bg1126",
     "https://game.gtimg.cn/images/cf/web202410/default.jpg",
     "https://game.gtimg.cn/images/cf/web202410/part9-item2-img1.jpg"
-   ]
+   ],
+   "upd": "pinned",
+   "ver": "7.6.9.1213"
   },
   {
    "n": "绝区零",
@@ -8826,7 +9543,8 @@
    "img": null,
    "score": 4.5,
    "review": "动作二游新秀，打击感和美术口碑好。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "绝地求生PUBG",
@@ -8847,7 +9565,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/578080/bf9b3de5896d4ec7ef9531938b26946cded81fdf/ss_bf9b3de5896d4ec7ef9531938b26946cded81fdf.1920x1080.jpg?t=1796284799",
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/578080/faa4f9f6caa9613f07fd1193a143f66e0fac489c/ss_faa4f9f6caa9613f07fd1193a143f66e0fac489c.1920x1080.jpg?t=1796284799",
     "https://wstatic-prod.pubg.com/web/live/main_f310d26/img/39592df.webp"
-   ]
+   ],
+   "upd": "page"
   },
   {
    "n": "艾尔登法环",
@@ -8862,7 +9581,8 @@
    "img": null,
    "score": 4.8,
    "review": "魂系开放世界标杆，难度和探索口碑双高。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "英雄联盟",
@@ -8883,7 +9603,9 @@
     "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/fb91062fc8d655a1b3d124b0ac9025ecdcd5d1dc-1920x1080.jpg?accountingTag=LoL",
     "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/cca77f5ce92468b6b7851d768c0162a0df11caf2-1920x1080.jpg?accountingTag=LoL",
     "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/4c59eeaf4adc540fd42745bd5c71563fba8f6288-3840x1328.png?accountingTag=LoL"
-   ]
+   ],
+   "upd": "pinned",
+   "ver": "3.11.28.2025"
   },
   {
    "n": "荒野大镖客：救赎2",
@@ -8898,7 +9620,8 @@
    "img": null,
    "score": 4.8,
    "review": "西部开放世界细节狂魔，沉浸感口碑顶级。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "街头霸王6",
@@ -8913,7 +9636,8 @@
    "img": null,
    "score": 4.3,
    "review": "卡普空格斗游戏新作，现代操作与环球游历模式，玩家口碑中上，值得一试。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "赛博朋克2077",
@@ -8928,7 +9652,8 @@
    "img": null,
    "score": 4.6,
    "review": "发售翻车后靠更新翻身，夜之城口碑回暖。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "跑跑卡丁车",
@@ -8943,7 +9668,8 @@
    "img": null,
    "score": 4.1,
    "review": "竞速网游经典，漂移手感至今被怀念。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "逃离塔科夫",
@@ -8958,7 +9684,8 @@
    "img": null,
    "score": 4.3,
    "review": "硬核军事射击游戏，搜刮撤离与拟真生存，玩家口碑中上，值得一试。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "逆战",
@@ -8973,7 +9700,8 @@
    "img": null,
    "score": 4.0,
    "review": "腾讯FPS网游，以塔防与猎场PVE模式为特色，同类游戏里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "逆水寒",
@@ -8988,7 +9716,8 @@
    "img": null,
    "score": 4.1,
    "review": "武侠 MMO 画面强，活动和氪金话题不少。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "重返未来：1999",
@@ -9003,7 +9732,8 @@
    "img": null,
    "score": 4.0,
    "review": "深蓝互动回合制RPG，复古神秘学题材，同类游戏里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "铁拳8",
@@ -9018,7 +9748,8 @@
    "img": null,
    "score": 4.1,
    "review": "万代南梦宫3D格斗游戏，热血系统强化进攻，同类游戏里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "问道",
@@ -9033,7 +9764,8 @@
    "img": null,
    "score": 4.2,
    "review": "经典回合制网游，五行相生与道行系统，玩家口碑中上，值得一试。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "阴阳师",
@@ -9048,7 +9780,8 @@
    "img": null,
    "score": 4.2,
    "review": "网易和风回合制RPG，式神收集与斗技玩法，热度和可玩性都在线。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "魔兽世界",
@@ -9063,7 +9796,8 @@
    "img": null,
    "score": 4.6,
    "review": "MMORPG 标杆，艾泽拉斯情怀无可替代。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "鸣潮",
@@ -9078,7 +9812,8 @@
    "img": null,
    "score": 4.4,
    "review": "开放世界动作二游，战斗手感口碑不错。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "黑神话：悟空",
@@ -9099,7 +9834,8 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/ss_524a39da392ee83dde091033562bc719d46b5838.1920x1080.jpg?t=1760601605",
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/ss_968bbc9caceb7d798bd0c393e1e9b4c44ed6d835.1920x1080.jpg?t=1760601605",
     "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2358720/f40ef565c380c617020e559b4b4b089edd93ec09/capsule_616x353.jpg?t=1760601605"
-   ]
+   ],
+   "upd": "page"
   },
   {
    "n": "龙之谷",
@@ -9114,7 +9850,8 @@
    "img": null,
    "score": 4.1,
    "review": "3D动作网游，无锁定战斗与副本刷图，热度和可玩性都在线。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "千牛",
@@ -9129,7 +9866,8 @@
    "img": null,
    "score": 4.1,
    "review": "淘宝卖家工作台，开店必备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "抖店",
@@ -9144,7 +9882,9 @@
    "img": null,
    "score": 4.0,
    "review": "抖音商家后台，直播电商卖家必备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "1.3.11"
   },
   {
    "n": "视频号助手",
@@ -9159,7 +9899,8 @@
    "img": null,
    "score": 4.2,
    "review": "微信视频号创作者后台，口碑中规中矩。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "阿里旺旺",
@@ -9174,7 +9915,9 @@
    "img": null,
    "score": 3.9,
    "review": "淘宝卖家沟通老工具，逐渐被千牛替代。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "10.03.39"
   },
   {
    "n": "Bigo Live",
@@ -9189,7 +9932,8 @@
    "img": null,
    "score": 3.8,
    "review": "欢聚旗下海外直播平台，网页版可看，直播短视频场景够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Descript",
@@ -9204,7 +9948,8 @@
    "img": null,
    "score": 4.4,
    "review": "像编辑文档一样剪视频播客的工具，有Windows版，剪辑创作口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "FFmpeg",
@@ -9219,7 +9964,9 @@
    "img": null,
    "score": 4.5,
    "review": "开源音视频处理工具集，官网下载Windows版，剪辑创作口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "9.1"
   },
   {
    "n": "OBS插件StreamElements",
@@ -9234,7 +9981,8 @@
    "img": null,
    "score": 3.7,
    "review": "直播叠加层与互动小工具，网页版配置，口碑中规中矩。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "TT语音",
@@ -9249,7 +9997,8 @@
    "img": null,
    "score": 4.2,
    "review": "语音开黑与陪玩社交平台，有PC客户端，沟通协作够用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "万兴优转",
@@ -9264,7 +10013,8 @@
    "img": null,
    "score": 4.0,
    "review": "视频格式转换与压缩工具，有Windows版，同类工具里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "全民K歌",
@@ -9279,7 +10029,9 @@
    "img": null,
    "score": 4.2,
    "review": "腾讯旗下K歌平台，网页版可唱可听，日常看听够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "2.21.170"
   },
   {
    "n": "哔哩哔哩直播姬",
@@ -9294,7 +10046,8 @@
    "img": null,
    "score": 4.1,
    "review": "B站官方开播工具，弹幕联动方便。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "唱吧",
@@ -9309,7 +10062,8 @@
    "img": null,
    "score": 3.8,
    "review": "手机K歌与音乐社交平台，网页版可听，同类里口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "图怪兽",
@@ -9324,7 +10078,8 @@
    "img": null,
    "score": 4.2,
    "review": "在线做封面海报与短视频配图的工具，网页版，设计作图口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "快影",
@@ -9339,7 +10094,8 @@
    "img": null,
    "score": 4.0,
    "review": "快手系剪辑工具，模板多，功能中规中矩。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "快手",
@@ -9354,7 +10110,8 @@
    "img": null,
    "score": 4.0,
    "review": "老铁文化浓厚，直播带货和短视频都热闹。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "快手极速版",
@@ -9369,7 +10126,8 @@
    "img": null,
    "score": 3.3,
    "review": "轻量版短视频，金币提现玩法争议多。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "快手直播伴侣",
@@ -9384,7 +10142,8 @@
    "img": null,
    "score": 4.1,
    "review": "快手官方Windows开播工具，官网下载，口碑中规中矩。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "抖音直播伴侣",
@@ -9399,7 +10158,9 @@
    "img": null,
    "score": 4.2,
    "review": "抖音官方开播工具，上手简单功能够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "13.6.2"
   },
   {
    "n": "斗鱼",
@@ -9414,7 +10175,8 @@
    "img": null,
    "score": 4.0,
    "review": "游戏直播老牌，运营口碑起伏。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "格式工厂",
@@ -9429,7 +10191,9 @@
    "img": null,
    "score": 3.9,
    "review": "老牌格式转换，功能全，捆绑推广要注意。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "5.22.0.0"
   },
   {
    "n": "网易CC直播",
@@ -9444,7 +10208,8 @@
    "img": null,
    "score": 3.7,
    "review": "网易旗下游戏与娱乐直播平台，网页版可看，主播和创作者常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "酷狗繁星直播",
@@ -9459,7 +10224,8 @@
    "img": null,
    "score": 4.1,
    "review": "酷狗旗下音乐娱乐直播平台，网页版可看，直播短视频场景够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "AS SSD Benchmark",
@@ -9474,7 +10240,8 @@
    "img": null,
    "score": 4.4,
    "review": "固态硬盘性能测试工具，小工具解决大问题。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Autoruns",
@@ -9489,7 +10256,8 @@
    "img": null,
    "score": 4.3,
    "review": "微软Sysinternals开机自启管理工具，装机维护实用工具，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "CrystalDiskInfo",
@@ -9504,7 +10272,8 @@
    "img": null,
    "score": 4.6,
    "review": "硬盘健康查看标杆，验盘必备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "CrystalDiskMark",
@@ -9519,7 +10288,8 @@
    "img": null,
    "score": 4.5,
    "review": "硬盘测速常用工具，结果直观。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Disk Drill",
@@ -9534,7 +10304,8 @@
    "img": null,
    "score": 4.2,
    "review": "数据恢复软件，支持多种存储设备，小工具解决大问题。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "DiskGenius",
@@ -9549,7 +10320,8 @@
    "img": null,
    "score": 4.6,
    "review": "分区和数据恢复老牌，装机必备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "EaseUS Data Recovery Wizard",
@@ -9564,7 +10336,8 @@
    "img": null,
    "score": 4.1,
    "review": "易我数据恢复软件，找回误删文件，装机维护实用工具，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Edgeless",
@@ -9579,7 +10352,8 @@
    "img": null,
    "score": 4.4,
    "review": "开源PE系统，插件化设计，小工具解决大问题。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "ExplorerPatcher",
@@ -9594,7 +10368,8 @@
    "img": null,
    "score": 4.7,
    "review": "恢复Windows经典任务栏与开始菜单的开源工具，系统折腾党常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "FirPE",
@@ -9609,7 +10384,8 @@
    "img": null,
    "score": 4.5,
    "review": "开源PE系统，装机维护工具，系统折腾党常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Genymotion",
@@ -9624,7 +10400,9 @@
    "img": null,
    "score": 4.6,
    "review": "安卓模拟器，适合开发与测试，同类工具里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "3.12.0"
   },
   {
    "n": "HD Tune",
@@ -9639,7 +10417,8 @@
    "img": null,
    "score": 4.3,
    "review": "硬盘性能与健康检测工具，小工具解决大问题。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "HotPE",
@@ -9654,7 +10433,8 @@
    "img": null,
    "score": 4.4,
    "review": "开源PE系统，支持模块扩展，装机维护实用工具，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "ISLC",
@@ -9669,7 +10449,9 @@
    "img": null,
    "score": 4.1,
    "review": "智能待机内存清理工具，改善游戏卡顿，小工具解决大问题。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "1.0.4.8"
   },
   {
    "n": "Mem Reduct",
@@ -9684,7 +10466,9 @@
    "img": null,
    "score": 4.2,
    "review": "内存清理与释放工具，装机维护实用工具，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "3.5.2"
   },
   {
    "n": "Process Explorer",
@@ -9699,7 +10483,8 @@
    "img": null,
    "score": 4.2,
    "review": "微软Sysinternals进程管理工具，小工具解决大问题。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "QEMU",
@@ -9714,7 +10499,8 @@
    "img": null,
    "score": 4.7,
    "review": "开源机器模拟器与虚拟机，同类工具里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Sandboxie Plus",
@@ -9729,7 +10515,9 @@
    "img": null,
    "score": 4.4,
    "review": "沙盘隔离运行软件，试毒和防流氓软件很实用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "1.19.1"
   },
   {
    "n": "SpaceSniffer",
@@ -9744,7 +10532,8 @@
    "img": null,
    "score": 4.3,
    "review": "可视化磁盘空间分析工具，装机维护实用工具，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "TrafficMonitor",
@@ -9759,7 +10548,9 @@
    "img": null,
    "score": 4.6,
    "review": "任务栏网速监控小工具，开源口碑好。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "1.86"
   },
   {
    "n": "TreeSize Free",
@@ -9774,7 +10565,8 @@
    "img": null,
    "score": 4.4,
    "review": "磁盘空间占用分析工具，系统折腾党常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Victoria",
@@ -9789,7 +10581,8 @@
    "img": null,
    "score": 4.2,
    "review": "硬盘检测与坏道修复工具，系统折腾党常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "WinDirStat",
@@ -9804,7 +10597,8 @@
    "img": null,
    "score": 4.5,
    "review": "开源磁盘空间统计工具，系统折腾党常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "WizTree",
@@ -9819,7 +10613,8 @@
    "img": null,
    "score": 4.1,
    "review": "极速磁盘空间分析工具，小工具解决大问题。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "万兴恢复专家",
@@ -9834,7 +10629,8 @@
    "img": null,
    "score": 4.4,
    "review": "万兴出品的数据恢复软件，小工具解决大问题。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "优启通",
@@ -9849,7 +10645,8 @@
    "img": null,
    "score": 4.4,
    "review": "国产PE装机维护工具，装机维护实用工具，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "嗨格式数据恢复大师",
@@ -9864,7 +10661,8 @@
    "img": null,
    "score": 4.4,
    "review": "国产数据恢复软件，系统折腾党常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Apache NetBeans",
@@ -9879,7 +10677,8 @@
    "img": null,
    "score": 4.6,
    "review": "开源多语言开发IDE，写代码做项目够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "ApiPost",
@@ -9894,7 +10693,9 @@
    "img": null,
    "score": 4.2,
    "review": "国产API调试与文档工具，同类工具里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "8.2.7"
   },
   {
    "n": "Apifox",
@@ -9909,7 +10710,8 @@
    "img": null,
    "score": 4.5,
    "review": "国产 API 协作工具，文档调试一体口碑好。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Charles",
@@ -9924,7 +10726,8 @@
    "img": null,
    "score": 4.5,
    "review": "HTTP代理抓包调试工具，写代码做项目够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "CodeBuddy",
@@ -9939,7 +10742,8 @@
    "img": null,
    "score": 4.2,
    "review": "腾讯云AI编程助手，写代码做项目够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Cursor",
@@ -9954,7 +10758,9 @@
    "img": null,
    "score": 4.6,
    "review": "AI 编程编辑器新秀，补全和对话口碑上升很快。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "3.36.19"
   },
   {
    "n": "Eclipse",
@@ -9969,7 +10775,8 @@
    "img": null,
    "score": 4.7,
    "review": "开源Java等语言开发IDE，开发者工具口碑很好。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Fiddler",
@@ -9984,7 +10791,8 @@
    "img": null,
    "score": 4.2,
    "review": "HTTP抓包调试代理工具，写代码做项目够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "GNU Emacs",
@@ -9999,7 +10807,9 @@
    "img": null,
    "score": 4.3,
    "review": "高度可定制的文本编辑器，同类工具里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "30.1"
   },
   {
    "n": "HBuilderX",
@@ -10014,7 +10824,8 @@
    "img": null,
    "score": 4.3,
    "review": "国产前端与uni-app开发工具，开发者工具口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Insomnia",
@@ -10029,7 +10840,8 @@
    "img": null,
    "score": 4.4,
    "review": "开源API客户端与调试工具，开发者工具口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "JetBrains CLion",
@@ -10044,7 +10856,8 @@
    "img": null,
    "score": 4.1,
    "review": "C/C++专业开发IDE，同类工具里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "JetBrains DataGrip",
@@ -10059,7 +10872,8 @@
    "img": null,
    "score": 4.3,
    "review": "专业数据库管理IDE，写代码做项目够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "JetBrains GoLand",
@@ -10074,7 +10888,8 @@
    "img": null,
    "score": 4.3,
    "review": "Go语言专业开发IDE，写代码做项目够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "JetBrains PhpStorm",
@@ -10089,7 +10904,8 @@
    "img": null,
    "score": 4.5,
    "review": "PHP专业开发IDE，开发者工具口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "JetBrains Rider",
@@ -10104,7 +10920,8 @@
    "img": null,
    "score": 4.5,
    "review": ".NET跨平台开发IDE，同类工具里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "JetBrains RubyMine",
@@ -10119,7 +10936,8 @@
    "img": null,
    "score": 4.1,
    "review": "Ruby与Rails开发IDE，同类工具里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Laragon",
@@ -10134,7 +10952,9 @@
    "img": null,
    "score": 4.5,
    "review": "轻量本地Web开发环境，开发者工具口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "8.11.0"
   },
   {
    "n": "Microsoft SQL Server",
@@ -10149,7 +10969,8 @@
    "img": null,
    "score": 4.5,
    "review": "微软关系型数据库系统，同类工具里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "MongoDB",
@@ -10164,7 +10985,9 @@
    "img": null,
    "score": 4.8,
    "review": "开源文档型NoSQL数据库，同类工具里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "8.3.18"
   },
   {
    "n": "MongoDB Compass",
@@ -10179,7 +11002,9 @@
    "img": null,
    "score": 4.2,
    "review": "MongoDB官方图形管理工具，写代码做项目够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "1.55.0"
   },
   {
    "n": "Neovim",
@@ -10194,7 +11019,8 @@
    "img": null,
    "score": 4.3,
    "review": "现代化的Vim分支编辑器，开发者工具口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Nginx",
@@ -10209,7 +11035,9 @@
    "img": null,
    "score": 4.5,
    "review": "高性能Web服务器与反向代理，写代码做项目够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "1.31.11"
   },
   {
    "n": "PostgreSQL",
@@ -10224,7 +11052,9 @@
    "img": null,
    "score": 4.3,
    "review": "开源高级关系型数据库，同类工具里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "18.7"
   },
   {
    "n": "Redis",
@@ -10239,7 +11069,8 @@
    "img": null,
    "score": 4.1,
    "review": "高性能内存键值数据库，写代码做项目够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Redis Desktop Manager",
@@ -10254,7 +11085,8 @@
    "img": null,
    "score": 4.1,
    "review": "Redis可视化管理客户端，写代码做项目够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Sublime Text",
@@ -10269,7 +11101,8 @@
    "img": null,
    "score": 4.5,
    "review": "启动快颜值高，老牌编辑器口碑稳。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Trae",
@@ -10284,7 +11117,9 @@
    "img": null,
    "score": 4.6,
    "review": "字节跳动AI编程工具，写代码做项目够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "2.3.93439"
   },
   {
    "n": "Vim",
@@ -10299,7 +11134,9 @@
    "img": null,
    "score": 4.3,
    "review": "经典终端文本编辑器，同类工具里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "9.2.1600"
   },
   {
    "n": "WSL",
@@ -10314,7 +11151,8 @@
    "img": null,
    "score": 4.5,
    "review": "Windows子系统运行Linux，同类工具里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Windsurf",
@@ -10329,7 +11167,8 @@
    "img": null,
    "score": 4.4,
    "review": "AI智能编程编辑器，开发者工具口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Wireshark",
@@ -10344,7 +11183,9 @@
    "img": null,
    "score": 4.7,
    "review": "抓包分析事实标准，网络工程师必备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "4.4.2"
   },
   {
    "n": "XAMPP",
@@ -10359,7 +11200,8 @@
    "img": null,
    "score": 4.2,
    "review": "本地PHP开发环境集成包，同类工具里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Zed",
@@ -10374,7 +11216,9 @@
    "img": null,
    "score": 4.4,
    "review": "高性能协作代码编辑器，同类工具里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "1.33.0"
   },
   {
    "n": "pgAdmin",
@@ -10389,7 +11233,9 @@
    "img": null,
    "score": 4.2,
    "review": "PostgreSQL官方管理工具，同类工具里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "9.20"
   },
   {
    "n": "phpStudy",
@@ -10404,7 +11250,9 @@
    "img": null,
    "score": 4.5,
    "review": "国产PHP本地集成开发环境，开发者工具口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "3.5.1"
   },
   {
    "n": "宝塔面板",
@@ -10419,7 +11267,8 @@
    "img": null,
    "score": 4.4,
    "review": "国产服务器运维管理面板，同类工具里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "微信开发者工具",
@@ -10434,7 +11283,9 @@
    "img": null,
    "score": 4.3,
    "review": "小程序开发官方工具，调试体验持续改进。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "2.02.2612010"
   },
   {
    "n": "抖音开发者工具",
@@ -10449,7 +11300,8 @@
    "img": null,
    "score": 4.2,
    "review": "抖音小程序官方开发工具，开发者工具口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "支付宝小程序开发者工具",
@@ -10464,7 +11316,9 @@
    "img": null,
    "score": 4.4,
    "review": "支付宝小程序官方开发工具，写代码做项目够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "3.9.92"
   },
   {
    "n": "通义灵码",
@@ -10479,7 +11333,8 @@
    "img": null,
    "score": 4.4,
    "review": "阿里云AI编程助手，写代码做项目够用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "GoTo Meeting",
@@ -10494,7 +11349,8 @@
    "img": null,
    "score": 3.8,
    "review": "在线视频会议软件，沟通协作够用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Google Calendar",
@@ -10509,7 +11365,8 @@
    "img": null,
    "score": 3.9,
    "review": "谷歌日历日程管理，功能扎实，学习成本不高。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Google Chat",
@@ -10524,7 +11381,8 @@
    "img": null,
    "score": 3.8,
    "review": "谷歌团队聊天工具，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "KakaoTalk",
@@ -10539,7 +11397,8 @@
    "img": null,
    "score": 4.1,
    "review": "韩国即时通讯软件，日常联系和办公都顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "LINE",
@@ -10554,7 +11413,8 @@
    "img": null,
    "score": 4.3,
    "review": "即时通讯软件，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Mailspring",
@@ -10569,7 +11429,9 @@
    "img": null,
    "score": 4.5,
    "review": "开源邮件客户端，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "2.0.3"
   },
   {
    "n": "Microsoft To Do",
@@ -10584,7 +11446,8 @@
    "img": null,
    "score": 3.9,
    "review": "微软待办事项软件，办公协作口碑中上，够日常用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Proton Mail",
@@ -10599,7 +11462,9 @@
    "img": null,
    "score": 4.2,
    "review": "加密电子邮箱服务，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "1.17.0"
   },
   {
    "n": "RingCentral",
@@ -10614,7 +11479,8 @@
    "img": null,
    "score": 4.3,
    "review": "企业云通信与会议平台，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Signal",
@@ -10629,7 +11495,9 @@
    "img": null,
    "score": 4.2,
    "review": "加密即时通讯软件，沟通协作够用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "8.39.3"
   },
   {
    "n": "Slack",
@@ -10644,7 +11512,9 @@
    "img": null,
    "score": 4.3,
    "review": "团队即时通讯协作平台，沟通协作够用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "4.53.304"
   },
   {
    "n": "Spark Mail",
@@ -10659,7 +11529,8 @@
    "img": null,
    "score": 4.0,
    "review": "智能邮件客户端，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Telegram",
@@ -10674,7 +11545,8 @@
    "img": null,
    "score": 4.5,
    "review": "即时通讯口碑好，国内使用有门槛。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Viber",
@@ -10689,7 +11561,8 @@
    "img": null,
    "score": 3.9,
    "review": "即时通讯与网络电话，日常联系和办公都顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "WeLink",
@@ -10704,7 +11577,8 @@
    "img": null,
    "score": 3.9,
    "review": "华为企业协同办公平台，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Webex",
@@ -10719,7 +11593,8 @@
    "img": null,
    "score": 4.3,
    "review": "思科视频会议平台，日常联系和办公都顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "WhatsApp",
@@ -10734,7 +11609,8 @@
    "img": null,
    "score": 4.4,
    "review": "海外国民聊天应用，国内用得少。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Yahoo Mail",
@@ -10749,7 +11625,8 @@
    "img": null,
    "score": 4.2,
    "review": "雅虎电子邮箱服务，日常联系和办公都顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Zoho Mail",
@@ -10764,7 +11641,9 @@
    "img": null,
    "score": 4.1,
    "review": "Zoho企业邮箱服务，日常联系和办公都顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "1.10.7"
   },
   {
    "n": "iCloud Mail",
@@ -10779,7 +11658,8 @@
    "img": null,
    "score": 3.8,
    "review": "苹果iCloud邮箱网页版，日常联系和办公都顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "华为云会议",
@@ -10794,7 +11674,8 @@
    "img": null,
    "score": 4.4,
    "review": "华为云视频会议服务，沟通协作够用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "小鱼易连",
@@ -10809,7 +11690,8 @@
    "img": null,
    "score": 4.3,
    "review": "云视频会议平台，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "瞩目",
@@ -10824,7 +11706,8 @@
    "img": null,
    "score": 4.1,
    "review": "国产视频会议软件，日常联系和办公都顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "腾讯云会议",
@@ -10839,7 +11722,8 @@
    "img": null,
    "score": 3.9,
    "review": "腾讯云企业会议服务，沟通协作够用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "腾讯企点",
@@ -10854,7 +11738,8 @@
    "img": null,
    "score": 4.3,
    "review": "腾讯企业客户沟通平台，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Adobe Media Encoder",
@@ -10869,7 +11754,8 @@
    "img": null,
    "score": 4.1,
    "review": "专业音视频编码导出工具，做视频够用，上手看熟练度。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Camtasia",
@@ -10884,7 +11770,8 @@
    "img": null,
    "score": 4.1,
    "review": "屏幕录制与视频剪辑软件，剪辑创作口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "EDIUS",
@@ -10899,7 +11786,8 @@
    "img": null,
    "score": 3.9,
    "review": "广播级非线性视频编辑软件，同类工具里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "EV录屏",
@@ -10914,7 +11802,9 @@
    "img": null,
    "score": 4.3,
    "review": "国产屏幕录制直播工具，做视频够用，上手看熟练度。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "5.6.0"
   },
   {
    "n": "HitFilm",
@@ -10929,7 +11819,8 @@
    "img": null,
    "score": 4.4,
    "review": "视频剪辑与视觉特效软件，剪辑创作口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "MKVToolNix",
@@ -10944,7 +11835,8 @@
    "img": null,
    "score": 4.3,
    "review": "MKV视频封装与编辑工具，做视频够用，上手看熟练度。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "MediaCoder",
@@ -10959,7 +11851,8 @@
    "img": null,
    "score": 4.3,
    "review": "通用音视频转码软件，剪辑创作口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "ScreenToGif",
@@ -10974,7 +11867,9 @@
    "img": null,
    "score": 4.4,
    "review": "录制屏幕生成GIF动画，同类工具里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "2.43.3"
   },
   {
    "n": "ShanaEncoder",
@@ -10989,7 +11884,8 @@
    "img": null,
    "score": 4.6,
    "review": "免费快速的视频编码转换工具，剪辑创作口碑很好。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Shutter Encoder",
@@ -11004,7 +11900,8 @@
    "img": null,
    "score": 4.3,
    "review": "免费专业音视频转码工具，做视频够用，上手看熟练度。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Snagit",
@@ -11019,7 +11916,8 @@
    "img": null,
    "score": 4.0,
    "review": "专业截图与屏幕录制软件，文件处理效率工具，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Topaz Video AI",
@@ -11034,7 +11932,8 @@
    "img": null,
    "score": 4.1,
    "review": "AI视频增强放大与补帧，同类工具里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "VEGAS Pro",
@@ -11049,7 +11948,8 @@
    "img": null,
    "score": 4.0,
    "review": "专业视频剪辑与音频制作，剪辑创作口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "oCam",
@@ -11064,7 +11964,8 @@
    "img": null,
    "score": 4.2,
    "review": "轻量屏幕录制工具，做视频够用，上手看熟练度。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "万兴喵影 Filmora",
@@ -11079,7 +11980,9 @@
    "img": null,
    "score": 4.4,
    "review": "简单易用的视频剪辑软件，剪辑创作口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "16.2.11"
   },
   {
    "n": "威力导演 PowerDirector",
@@ -11094,7 +11997,8 @@
    "img": null,
    "score": 4.2,
    "review": "全能视频剪辑与特效软件，同类工具里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "狸窝全能视频转换器",
@@ -11109,7 +12013,8 @@
    "img": null,
    "score": 4.1,
    "review": "多格式视频转换工具，做视频够用，上手看熟练度。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "迅捷视频转换器",
@@ -11124,7 +12029,8 @@
    "img": null,
    "score": 4.0,
    "review": "视频格式转换与剪辑工具，做视频够用，上手看熟练度。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "NGA玩家社区",
@@ -11139,7 +12045,8 @@
    "img": null,
    "score": 3.9,
    "review": "游戏玩家交流社区平台，玩对应游戏基本绕不开。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "AnyDesk",
@@ -11154,7 +12061,8 @@
    "img": null,
    "score": 4.4,
    "review": "轻量远程控制，连接速度口碑好。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Chrome远程桌面",
@@ -11169,7 +12077,8 @@
    "img": null,
    "score": 4.1,
    "review": "谷歌免费远程桌面服务，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "DWService",
@@ -11184,7 +12093,8 @@
    "img": null,
    "score": 4.5,
    "review": "免费远程访问与控制服务，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "DeskIn",
@@ -11199,7 +12109,9 @@
    "img": null,
    "score": 4.5,
    "review": "国产远程桌面软件，支持高清串流，远程连接口碑中上，够日常用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "3.3.5.3"
   },
   {
    "n": "Moonlight",
@@ -11214,7 +12126,9 @@
    "img": null,
    "score": 4.4,
    "review": "开源游戏串流客户端，远程连接口碑中上，够日常用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "6.2.0"
   },
   {
    "n": "NoMachine",
@@ -11229,7 +12143,9 @@
    "img": null,
    "score": 4.4,
    "review": "远程桌面软件，支持多媒体串流，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "10.3.10"
   },
   {
    "n": "Parsec",
@@ -11244,7 +12160,8 @@
    "img": null,
    "score": 4.2,
    "review": "低延迟远程桌面，适合游戏串流，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "RayLink",
@@ -11259,7 +12176,8 @@
    "img": null,
    "score": 4.3,
    "review": "国产远程控制软件，支持高帧率串流，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "RealVNC",
@@ -11274,7 +12192,8 @@
    "img": null,
    "score": 4.4,
    "review": "VNC远程控制软件，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "RustDesk",
@@ -11289,7 +12208,9 @@
    "img": null,
    "score": 4.5,
    "review": "开源远程控制，可自建服务器口碑上升。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "1.5.5"
   },
   {
    "n": "Splashtop",
@@ -11304,7 +12225,9 @@
    "img": null,
    "score": 4.1,
    "review": "远程桌面与远程支持软件，远程办公和帮人修电脑顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "3.8.6.6"
   },
   {
    "n": "Sunshine",
@@ -11319,7 +12242,8 @@
    "img": null,
    "score": 4.5,
    "review": "开源游戏串流服务端，配合Moonlight使用，远程办公和帮人修电脑顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Tailscale",
@@ -11334,7 +12258,8 @@
    "img": null,
    "score": 4.0,
    "review": "基于WireGuard的组网工具，配置简单，远程连接口碑中上，够日常用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "TeamViewer",
@@ -11349,7 +12274,8 @@
    "img": null,
    "score": 4.1,
    "review": "远程控制老牌，商用检测和价格争议不少。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "TigerVNC",
@@ -11364,7 +12290,8 @@
    "img": null,
    "score": 4.2,
    "review": "高性能开源VNC实现，远程办公和帮人修电脑顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "TightVNC",
@@ -11379,7 +12306,9 @@
    "img": null,
    "score": 4.6,
    "review": "免费VNC远程控制软件，远程连接口碑很好，够日常用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "2.8.91"
   },
   {
    "n": "UltraVNC",
@@ -11394,7 +12323,8 @@
    "img": null,
    "score": 4.5,
    "review": "开源VNC远程控制软件，远程办公和帮人修电脑顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "ZeroTier",
@@ -11409,7 +12339,8 @@
    "img": null,
    "score": 4.1,
    "review": "虚拟局域网组网工具，远程连接口碑中上，够日常用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "网易UU远程",
@@ -11424,7 +12355,9 @@
    "img": null,
    "score": 4.3,
    "review": "网易出品远程，游戏串流口碑不错。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "4.49.0.6162"
   },
   {
    "n": "贝锐蒲公英",
@@ -11439,7 +12372,8 @@
    "img": null,
    "score": 4.0,
    "review": "异地组网工具，组建虚拟局域网，远程办公和帮人修电脑顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "博易大师",
@@ -11454,7 +12388,8 @@
    "img": null,
    "score": 3.8,
    "review": "期货行情交易软件，投资者工具口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "富途牛牛",
@@ -11469,7 +12404,8 @@
    "img": null,
    "score": 4.2,
    "review": "富途证券行情交易软件，行情交易够用，注意风险。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "平安证券",
@@ -11484,7 +12420,8 @@
    "img": null,
    "score": 4.2,
    "review": "平安证券行情交易平台，投资者工具口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "广发易淘金",
@@ -11499,7 +12436,8 @@
    "img": null,
    "score": 3.7,
    "review": "广发证券行情交易软件，投资者工具口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "快期",
@@ -11514,7 +12452,8 @@
    "img": null,
    "score": 3.8,
    "review": "期货交易终端软件，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "招商证券智远一户通",
@@ -11529,7 +12468,8 @@
    "img": null,
    "score": 3.8,
    "review": "招商证券行情交易软件，投资者工具口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "文华财经",
@@ -11544,7 +12484,8 @@
    "img": null,
    "score": 4.1,
    "review": "期货行情与交易软件，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "易盛",
@@ -11559,7 +12500,8 @@
    "img": null,
    "score": 3.7,
    "review": "郑州易盛期货交易系统，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "申万宏源大赢家",
@@ -11574,7 +12516,8 @@
    "img": null,
    "score": 4.0,
    "review": "申万宏源证券交易软件，投资者工具口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "老虎证券",
@@ -11589,7 +12532,8 @@
    "img": null,
    "score": 3.9,
    "review": "老虎国际证券交易平台，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "银河证券",
@@ -11604,7 +12548,8 @@
    "img": null,
    "score": 4.0,
    "review": "中国银河证券官网，投资者工具口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Calibre",
@@ -11619,7 +12564,8 @@
    "img": null,
    "score": 4.6,
    "review": "电子书管理标杆，格式转换强。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "Kindle阅读",
@@ -11634,7 +12580,8 @@
    "img": null,
    "score": 4.2,
    "review": "亚马逊电子书阅读，书库和同步方便。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Koodo Reader",
@@ -11649,7 +12596,9 @@
    "img": null,
    "score": 4.1,
    "review": "开源跨平台电子书阅读器，支持Windows，同类里表现稳当。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "2.5.1"
   },
   {
    "n": "Zotero",
@@ -11664,7 +12613,8 @@
    "img": null,
    "score": 4.7,
    "review": "文献管理开源标杆，科研人必备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "ABBYY FineReader",
@@ -11679,7 +12629,8 @@
    "img": null,
    "score": 4.3,
    "review": "专业OCR文字识别软件，小而实用的工具。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Apple Devices",
@@ -11694,7 +12645,8 @@
    "img": null,
    "score": 3.9,
    "review": "微软商店版苹果设备管理应用，装机找驱动认准官方入口。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "Apple iTunes",
@@ -11709,7 +12661,8 @@
    "img": null,
    "score": 3.8,
    "review": "苹果iTunes媒体与设备管理，影音体验中规中矩，资源看个人喜好。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "一加 OnePlus支持",
@@ -11724,7 +12677,8 @@
    "img": null,
    "score": 3.8,
    "review": "一加手机服务与产品支持，硬件玩家实用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "三星 Smart Switch",
@@ -11739,7 +12693,8 @@
    "img": null,
    "score": 4.4,
    "review": "三星手机数据迁移官方工具，装机找驱动认准官方入口。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "佳能 Canon支持",
@@ -11754,7 +12709,8 @@
    "img": null,
    "score": 3.9,
    "review": "佳能打印机相机驱动下载，装机找驱动认准官方入口。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "兄弟 Brother支持",
@@ -11769,7 +12725,8 @@
    "img": null,
    "score": 4.1,
    "review": "兄弟打印机驱动下载支持，装机找驱动认准官方入口。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "八位堂 8BitDo",
@@ -11784,7 +12741,8 @@
    "img": null,
    "score": 3.6,
    "review": "八位堂手柄固件与支持，口碑一般，装之前多比较同类。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "北通 BETOP",
@@ -11799,7 +12757,8 @@
    "img": null,
    "score": 3.9,
    "review": "北通手柄驱动与产品支持，硬件玩家实用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "华为手机助手 HiSuite",
@@ -11814,7 +12773,8 @@
    "img": null,
    "score": 4.2,
    "review": "华为手机连接电脑官方助手，装机找驱动认准官方入口。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "华为电脑管家",
@@ -11829,7 +12789,8 @@
    "img": null,
    "score": 3.9,
    "review": "华为笔记本驱动与多屏协同，装机找驱动认准官方入口。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "华擎 ASRock",
@@ -11844,7 +12805,8 @@
    "img": null,
    "score": 3.7,
    "review": "华擎主板显卡驱动与支持，对应品牌用户必备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "华硕 ROG",
@@ -11859,7 +12821,8 @@
    "img": null,
    "score": 3.9,
    "review": "ROG电竞硬件驱动与支持，装机找驱动认准官方入口。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "奔图 Pantum",
@@ -11874,7 +12837,8 @@
    "img": null,
    "score": 3.6,
    "review": "奔图打印机驱动与支持，口碑一般，装之前多比较同类。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "宏碁 Acer",
@@ -11889,7 +12853,8 @@
    "img": null,
    "score": 3.7,
    "review": "宏碁电脑驱动与产品支持，装机找驱动认准官方入口。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "小米手机助手",
@@ -11904,7 +12869,8 @@
    "img": null,
    "score": 4.1,
    "review": "小米手机连接电脑官方助手，装机找驱动认准官方入口。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "小米电脑管家",
@@ -11919,7 +12885,8 @@
    "img": null,
    "score": 3.7,
    "review": "小米笔记本驱动与互联服务，装机找驱动认准官方入口。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "得力 Deli",
@@ -11934,7 +12901,8 @@
    "img": null,
    "score": 4.0,
    "review": "得力办公设备与打印产品支持，硬件玩家实用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "必恩威 PNY",
@@ -11949,7 +12917,8 @@
    "img": null,
    "score": 4.0,
    "review": "PNY显卡与存储产品支持，对应品牌用户必备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "惠普 HP支持",
@@ -11964,7 +12933,8 @@
    "img": null,
    "score": 4.0,
    "review": "惠普电脑打印机驱动下载，硬件玩家实用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "戴尔 Dell支持",
@@ -11979,7 +12949,8 @@
    "img": null,
    "score": 3.6,
    "review": "戴尔电脑驱动与产品支持，口碑一般，装之前多比较同类。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "扫描全能王",
@@ -11994,7 +12965,8 @@
    "img": null,
    "score": 4.3,
    "review": "文档扫描与OCR识别应用，日常办公很顺手。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "昂达 ONDA",
@@ -12009,7 +12981,8 @@
    "img": null,
    "score": 3.7,
    "review": "昂达主板与数码产品支持，对应品牌用户必备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "明基 BenQ",
@@ -12024,7 +12997,8 @@
    "img": null,
    "score": 3.6,
    "review": "明基显示器驱动与产品支持，口碑一般，装之前多比较同类。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "映泰 BIOSTAR",
@@ -12039,7 +13013,8 @@
    "img": null,
    "score": 3.7,
    "review": "映泰主板驱动与产品支持，硬件玩家实用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "樱桃 Cherry",
@@ -12054,7 +13029,8 @@
    "img": null,
    "score": 3.7,
    "review": "Cherry机械键盘驱动与支持，装机找驱动认准官方入口。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "爱普生 Epson支持",
@@ -12069,7 +13045,8 @@
    "img": null,
    "score": 4.1,
    "review": "爱普生打印机驱动下载，对应品牌用户必备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "白描OCR",
@@ -12084,7 +13061,8 @@
    "img": null,
    "score": 4.3,
    "review": "图片文字识别与扫描应用，文件处理效率工具，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "盖世小鸡 GameSir",
@@ -12099,7 +13077,8 @@
    "img": null,
    "score": 4.0,
    "review": "盖世小鸡手柄驱动与支持，装机找驱动认准官方入口。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "索泰 ZOTAC",
@@ -12114,7 +13093,8 @@
    "img": null,
    "score": 4.0,
    "review": "索泰显卡驱动与产品支持，硬件玩家实用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "翔升 ASL",
@@ -12129,7 +13109,8 @@
    "img": null,
    "score": 3.7,
    "review": "翔升显卡主板驱动与支持，硬件玩家实用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "耕升 GAINWARD",
@@ -12144,7 +13125,8 @@
    "img": null,
    "score": 4.0,
    "review": "耕升显卡驱动与产品支持，对应品牌用户必备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "联想 Lenovo支持",
@@ -12159,7 +13141,8 @@
    "img": null,
    "score": 3.6,
    "review": "联想电脑驱动与服务支持，口碑一般，装之前多比较同类。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "荣耀电脑管家",
@@ -12174,7 +13157,8 @@
    "img": null,
    "score": 4.2,
    "review": "荣耀笔记本驱动与互联服务，硬件玩家实用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "n": "蓝宝石 SAPPHIRE",
@@ -12189,7 +13173,8 @@
    "img": null,
    "score": 3.7,
    "review": "蓝宝石AMD显卡驱动与支持，对应品牌用户必备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "讯景 XFX",
@@ -12204,7 +13189,8 @@
    "img": null,
    "score": 3.8,
    "review": "讯景AMD显卡驱动与支持，对应品牌用户必备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "迪兰 Dataland",
@@ -12219,7 +13205,8 @@
    "img": null,
    "score": 3.6,
    "review": "迪兰AMD显卡驱动与支持，口碑一般，装之前多比较同类。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "铭瑄 MAXSUN",
@@ -12234,7 +13221,8 @@
    "img": null,
    "score": 3.8,
    "review": "铭瑄主板显卡驱动与支持，硬件玩家实用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "阿米洛 Varmilo",
@@ -12249,7 +13237,8 @@
    "img": null,
    "score": 4.0,
    "review": "阿米洛机械键盘产品支持，硬件玩家实用，口碑中上。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "n": "飞智 Flydigi",
@@ -12264,7 +13253,8 @@
    "img": null,
    "score": 3.8,
    "review": "飞智手柄驱动与产品支持，对应品牌用户必备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "c": "安全清理",
@@ -12279,7 +13269,8 @@
    "img": null,
    "score": 4.4,
    "review": "微软官方清理工具，无广告无捆绑，替代流氓管家口碑好。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "c": "驱动硬件",
@@ -12297,7 +13288,8 @@
    "imgs": [
     "https://geeks3d.com/furmark/i/furmark2.jpg",
     "https://geeks3d.com/public/jegx/2017q2/furmark-1-19-geforce-gtx1070-stress-test.jpg"
-   ]
+   ],
+   "upd": "page"
   },
   {
    "c": "驱动硬件",
@@ -12312,7 +13304,9 @@
    "img": null,
    "score": 4.5,
    "review": "温度电压监控小巧直观，烤机常开着看。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "1.69"
   },
   {
    "c": "驱动硬件",
@@ -12327,7 +13321,8 @@
    "img": null,
    "score": 4.5,
    "review": "CPU显卡电源全能烤机，稳定性测试口碑好。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "c": "驱动硬件",
@@ -12342,7 +13337,8 @@
    "img": null,
    "score": 4.7,
    "review": "开源风扇调速神器，温度曲线自定义口碑极好。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "c": "系统工具",
@@ -12357,7 +13353,8 @@
    "img": null,
    "score": 4.6,
    "review": "内存检测标杆，蓝屏排查先跑它。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "c": "系统工具",
@@ -12372,7 +13369,8 @@
    "img": null,
    "score": 4.7,
    "review": "动态壁纸天花板，创意工坊壁纸海量。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "c": "系统工具",
@@ -12387,7 +13385,8 @@
    "img": null,
    "score": 4.5,
    "review": "游戏缺 dll 先装它，微软官方运行库。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "c": "系统工具",
@@ -12402,7 +13401,8 @@
    "img": null,
    "score": 4.5,
    "review": "软件报错缺运行库时装它，装机常备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "auto"
   },
   {
    "c": "文件工具",
@@ -12422,7 +13422,9 @@
     "https://files.sumatrapdfreader.org/assets/sumatrapdf/epub-book-9135.png",
     "https://files.sumatrapdfreader.org/assets/sumatrapdf/pdf-tabs-bookmarks-bfd6.png",
     "https://files.sumatrapdfreader.org/assets/sumatrapdf/file-menu-6c75.png"
-   ]
+   ],
+   "upd": "pinned",
+   "ver": "3.6.1"
   },
   {
    "c": "文件工具",
@@ -12437,7 +13439,8 @@
    "img": null,
    "score": 4.4,
    "review": "免费 PDF 编辑无水印，口碑上升中。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "c": "文件工具",
@@ -12452,7 +13455,9 @@
    "img": null,
    "score": 4.6,
    "review": "开源离线 OCR，截图识字免费好用。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "2.1.5.7"
   },
   {
    "c": "下载网盘",
@@ -12467,7 +13472,9 @@
    "img": null,
    "score": 4.4,
    "review": "国产开源下载器，界面清爽口碑不错。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "2.0.0"
   },
   {
    "c": "安全清理",
@@ -12487,7 +13494,8 @@
     "https://bitwarden.com/assets/3WyxzjR9LxPQupg8BA35BU/1dcba6b3fb550687ae8be8a997c72c79/HomepageHero.png?w=1400&fm=jpg",
     "https://bitwarden.com/assets/3iHKn5mX3QIGCpFiisQDHA/79957b5fdef4f472335056d48e53fb6e/homepage-autofill.png?w=1200&fm=jpg",
     "https://bitwarden.com/assets/20CZAAq0Cpb1F30hSozIyl/5ef24e7b6213ddd3b62e2f00f3b3463f/homepage-share-at-scale.png?w=1200&fm=jpg"
-   ]
+   ],
+   "upd": "auto"
   },
   {
    "c": "安全清理",
@@ -12507,7 +13515,9 @@
     "https://keepassxc.org/assets/img/screenshots/database_view.png",
     "https://keepassxc.org/assets/img/screenshots/welcome_screen.png",
     "https://keepassxc.org/assets/img/screenshots/edit_entry.png"
-   ]
+   ],
+   "upd": "pinned",
+   "ver": "2.8.0"
   },
   {
    "c": "编程开发",
@@ -12522,7 +13532,9 @@
    "img": null,
    "score": 4.5,
    "review": "经典 SSH 终端，小巧稳定用了很多年。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "0.85"
   },
   {
    "c": "编程开发",
@@ -12537,7 +13549,8 @@
    "img": null,
    "score": 4.6,
    "review": "服务器传文件标杆，SFTP 口碑极好。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "c": "视频剪辑",
@@ -12556,7 +13569,9 @@
     "https://www.audacityteam.org/og-image.png",
     "https://www.audacityteam.org/_astro/hero-surface-studio-darkened.Bg6vZ4zE_Z1E7Af.webp",
     "https://www.audacityteam.org/_astro/release-video-thumb.DjjObcFH.webp"
-   ]
+   ],
+   "upd": "pinned",
+   "ver": "4.0.2"
   },
   {
    "c": "图像设计",
@@ -12571,7 +13586,8 @@
    "img": null,
    "score": 4.5,
    "review": "国产实时渲染出图快，建筑室内口碑好。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "c": "游戏工具",
@@ -12586,7 +13602,9 @@
    "img": null,
    "score": 4.5,
    "review": "开源游戏窗口放大缩放，老游戏也能高清。",
-   "imgs": []
+   "imgs": [],
+   "upd": "pinned",
+   "ver": "0.13.1"
   },
   {
    "c": "游戏工具",
@@ -12601,7 +13619,8 @@
    "img": null,
    "score": 4.6,
    "review": "帧生成缩放神器，老显卡帧率翻倍口碑好。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "c": "热门游戏",
@@ -12616,7 +13635,8 @@
    "img": null,
    "score": 4.4,
    "review": "漫威英雄射击，角色技能玩法口碑不错。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "c": "热门游戏",
@@ -12631,7 +13651,8 @@
    "img": null,
    "score": 4.4,
    "review": "抓帕鲁建基地，爆火过的生存游戏。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "c": "电商商家",
@@ -12646,7 +13667,8 @@
    "img": null,
    "score": 4.0,
    "review": "拼多多商家电脑端，管店回客服必备。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   },
   {
    "c": "驱动硬件",
@@ -12661,7 +13683,8 @@
    "img": null,
    "score": 4.2,
    "review": "vivo 手机电脑跨屏协同，传文件方便。",
-   "imgs": []
+   "imgs": [],
+   "upd": "page"
   }
  ],
  "bad": [
@@ -12748,10 +13771,39 @@
    "alt": "传文件用微信/QQ，或数据线直连。"
   }
  ],
- "version": 24,
+ "version": 26,
  "updated": "2026-12-31",
  "notice": "欢迎光临亦云电脑，买电脑/售后加微信 Come-on-June",
  "changelog": [
+  {
+   "version": "v1.3.1 程序更新",
+   "date": "2026-12-31",
+   "items": [
+    "[优化] 下载管理改为单窗口：点顶部「下载管理」直接在主窗口内出现，不再弹第二个窗口；再点一次或点「返回商店」回到商店",
+    "[新增] 安装后自动删包（默认开）：安装成功后自动删除安装包省空间，卡片按钮变回「直接下载」；取消/安装失败保留安装包可重试。下载管理页顶部可开关",
+    "[说明] 目录同步升 v26",
+    "[优化] 降低卡顿：启动扫描改为目录索引一次匹配（不再逐款查819次文件）、状态轮询1秒→3秒、下载分段并发减半、后台扫毒延后20秒、启动动画降到30fps、程序进程降为低于正常优先级，不跟正在用的软件抢资源"
+   ]
+  },
+  {
+   "version": "v1.3.0 程序更新",
+   "date": "2026-12-31",
+   "items": [
+    "[修复] 微信下载到旧版3.9：直链换官方4.2.2；OBS/VLC/CPU-Z/AIDA64 同步升最新版（目录v25）",
+    "[新增] 详情页版本标注：官方固定地址标注「自动最新版」，版本化直链显示具体版本号",
+    "[优化] 点安装立即拉起：安全结论缓存命中秒开；点安装时停掉后台扫毒不再跟安装程序抢磁盘/CPU，下载管理页扫毒延后60秒；安装程序以所在目录为工作目录启动"
+   ]
+  },
+  {
+   "version": "目录 v25",
+   "date": "2026-12-31",
+   "items": [
+    "[修复] 微信直链由旧版 3.9 通道换为官方 4.2.2（WeChatWin_4.2.2，2026-12-29 官方包）",
+    "[更新] 热门软件直链升最新版：OBS Studio 31.0.3→33.1.0、VLC 3.0.21→3.0.24、CPU-Z 2.14→3.02.1、AIDA64 7.60→8.50",
+    "[新增] 版本标注：详情页显示版本号；官方固定地址的标注「自动最新，下到即最新版」，版本化直链标注具体版本并定期巡检",
+    "[说明] 图吧工具箱按店主要求保持现有版本不升级；QQ 9.9.38、百度网盘 8.11.7、钉钉官网当前包等核查为现行版未改"
+   ]
+  },
   {
    "version": "v1.2.9 程序更新",
    "date": "2026-12-31",

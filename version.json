@@ -1,21 +1,50 @@
 {
- "version": "1.2.9",
- "url": "https://gh-proxy.com/https://github.com/yydnpf/yiyun-store/releases/download/v1.2.9/default.exe",
+ "version": "1.3.1",
+ "url": "https://gh-proxy.com/https://github.com/yydnpf/yiyun-store/releases/download/v1.3.1/default.exe",
  "urls": [
-  "https://gh-proxy.com/https://github.com/yydnpf/yiyun-store/releases/download/v1.2.9/default.exe",
-  "https://gh-proxy.org/https://github.com/yydnpf/yiyun-store/releases/download/v1.2.9/default.exe",
-  "https://github.com/yydnpf/yiyun-store/releases/download/v1.2.9/default.exe"
+  "https://gh-proxy.com/https://github.com/yydnpf/yiyun-store/releases/download/v1.3.1/default.exe",
+  "https://gh-proxy.org/https://github.com/yydnpf/yiyun-store/releases/download/v1.3.1/default.exe",
+  "https://github.com/yydnpf/yiyun-store/releases/download/v1.3.1/default.exe"
  ],
- "sha256": "715ffa6c23053216d45f1685f630256316fbfe9958ad188dd991c2cd45414f66",
- "packUrl": "https://gh-proxy.com/https://github.com/yydnpf/yiyun-store/releases/download/v1.2.9/default.exe.br",
+ "sha256": "5afabf8e124c60ea803571863d1ba4582baa74ea8bac1bd183f5ee5d6126182f",
+ "packUrl": "https://gh-proxy.com/https://github.com/yydnpf/yiyun-store/releases/download/v1.3.1/default.exe.br",
  "packUrls": [
-  "https://gh-proxy.com/https://github.com/yydnpf/yiyun-store/releases/download/v1.2.9/default.exe.br",
-  "https://gh-proxy.org/https://github.com/yydnpf/yiyun-store/releases/download/v1.2.9/default.exe.br",
-  "https://github.com/yydnpf/yiyun-store/releases/download/v1.2.9/default.exe.br"
+  "https://gh-proxy.com/https://github.com/yydnpf/yiyun-store/releases/download/v1.3.1/default.exe.br",
+  "https://gh-proxy.org/https://github.com/yydnpf/yiyun-store/releases/download/v1.3.1/default.exe.br",
+  "https://github.com/yydnpf/yiyun-store/releases/download/v1.3.1/default.exe.br"
  ],
- "packSha256": "8b5afb96b5c238a32ef8c70fc1eb2dfce4fbf080c83a6eeefeec16694eac63cb",
- "notes": "亦云软件商店 v1.2.9（目录 v24）：自更新多源并行+压缩包提速，内存优化",
+ "packSha256": "5012a5098129a1ae1559b4aba893745e2c30935d5d79a7425507f9295a8e5353",
+ "notes": "亦云软件商店 v1.3.1（目录 v26）：下载管理单窗口一键直达、安装成功后自动删包（可开关）、降低卡顿优化",
  "changelog": [
+  {
+   "version": "v1.3.1 程序更新",
+   "date": "2026-12-31",
+   "items": [
+    "[优化] 下载管理改为单窗口：点顶部「下载管理」直接在主窗口内出现，不再弹第二个窗口；再点一次或点「返回商店」回到商店",
+    "[新增] 安装后自动删包（默认开）：安装成功后自动删除安装包省空间，卡片按钮变回「直接下载」；取消/安装失败保留安装包可重试。下载管理页顶部可开关",
+    "[说明] 目录同步升 v26",
+    "[优化] 降低卡顿：启动扫描改为目录索引一次匹配（不再逐款查819次文件）、状态轮询1秒→3秒、下载分段并发减半、后台扫毒延后20秒、启动动画降到30fps、程序进程降为低于正常优先级，不跟正在用的软件抢资源"
+   ]
+  },
+  {
+   "version": "v1.3.0 程序更新",
+   "date": "2026-12-31",
+   "items": [
+    "[修复] 微信下载到旧版3.9：直链换官方4.2.2；OBS/VLC/CPU-Z/AIDA64 同步升最新版（目录v25）",
+    "[新增] 详情页版本标注：官方固定地址标注「自动最新版」，版本化直链显示具体版本号",
+    "[优化] 点安装立即拉起：安全结论缓存命中秒开；点安装时停掉后台扫毒不再跟安装程序抢磁盘/CPU，下载管理页扫毒延后60秒；安装程序以所在目录为工作目录启动"
+   ]
+  },
+  {
+   "version": "目录 v25",
+   "date": "2026-12-31",
+   "items": [
+    "[修复] 微信直链由旧版 3.9 通道换为官方 4.2.2（WeChatWin_4.2.2，2026-12-29 官方包）",
+    "[更新] 热门软件直链升最新版：OBS Studio 31.0.3→33.1.0、VLC 3.0.21→3.0.24、CPU-Z 2.14→3.02.1、AIDA64 7.60→8.50",
+    "[新增] 版本标注：详情页显示版本号；官方固定地址的标注「自动最新，下到即最新版」，版本化直链标注具体版本并定期巡检",
+    "[说明] 图吧工具箱按店主要求保持现有版本不升级；QQ 9.9.38、百度网盘 8.11.7、钉钉官网当前包等核查为现行版未改"
+   ]
+  },
   {
    "version": "v1.2.9 程序更新",
    "date": "2026-12-31",
